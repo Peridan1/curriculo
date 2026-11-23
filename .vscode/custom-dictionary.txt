@@ -109,7 +109,10 @@ adaptá
 adaptado
 adaptados
 adaptar
+adaptativo
+adaptáveis
 adapte
+adaptive
 add
 Add
 added
@@ -193,7 +196,6 @@ aguardando
 Aguardar
 Aguarde
 aguarde
-aimed
 ainda
 ajuda
 ajusta
@@ -215,7 +217,9 @@ algumas
 aliado
 aliases
 alien
+alignment
 alike
+alinhamento
 all
 All
 allFiles
@@ -437,7 +441,6 @@ aside
 ask
 aspect
 assegurando
-asset
 assets
 assignment
 assinatura
@@ -621,7 +624,6 @@ baselines
 BaseModel
 bash
 basic
-básica
 básico
 basis
 batch
@@ -635,6 +637,7 @@ before
 BEFORE
 beforeEach
 began
+beginning
 behavior
 behavioral
 Being
@@ -716,6 +719,7 @@ branches
 Branching
 Branco
 branco
+brand
 Brasil
 Brasileiro
 Brazil
@@ -991,7 +995,6 @@ clássico
 clássicos
 classics
 className
-classroom
 claude
 CLAUDE
 Claude
@@ -1137,7 +1140,6 @@ completely
 completion
 completo
 Completo
-completos
 complex
 Complex
 complexa
@@ -1146,6 +1148,7 @@ complexidade
 complexo
 compliance
 Component
+component
 componente
 Componente
 Componentes
@@ -1276,6 +1279,7 @@ Construção
 construí
 construída
 Construído
+construir
 Consultas
 Consulte
 consulte
@@ -1444,9 +1448,9 @@ coupons
 courses
 cover
 coverage
-covering
 CPU
 cpus
+craft
 crafted
 crafting
 create
@@ -1536,7 +1540,6 @@ CurriculumPage
 CurriculumView
 CurriculumViewProps
 Cursando
-curso
 cursor
 cursos
 curta
@@ -1546,6 +1549,8 @@ Custom
 customDictionaries
 customer
 Customer
+customização
+customizada
 Customizadas
 customizado
 Customizado
@@ -1555,7 +1560,6 @@ cyan
 Cyan
 Cyber
 Cyberpunk
-cycle
 dado
 dados
 Dados
@@ -1648,7 +1652,6 @@ delivery
 demais
 demandas
 demonstração
-demonstrar
 demonstration
 dentro
 Dentro
@@ -1769,7 +1772,6 @@ Deve
 DEVE
 developed
 Developer
-developer
 developers
 development
 Development
@@ -1823,7 +1825,6 @@ Digite
 digite
 digraph
 diligence
-dimensions
 dinâmica
 Dinâmica
 dinamicamente
@@ -1857,14 +1858,12 @@ diretrizes
 Diretrizes
 dirname
 dirPath
+disabled
 DISABLED
 disallow
 Disassembled
 disassembling
 disc
-disciplinada
-disciplinas
-Disciplined
 discount
 discovered
 discovery
@@ -1882,6 +1881,7 @@ displays
 disponibilizado
 disponíveis
 Disponível
+dispositivo
 dispositivos
 disser
 dist
@@ -1977,7 +1977,6 @@ Dynamic
 DynamicFavicon
 each
 Each
-Early
 early
 ease
 easter
@@ -2124,6 +2123,7 @@ entre
 ENTRE
 Entre
 Entrega
+entrega
 entregue
 entries
 entry
@@ -2165,7 +2165,6 @@ Escaláveis
 Escanear
 Escape
 esclarecimentos
-escolares
 escolha
 escolhas
 escondidas
@@ -2248,6 +2247,7 @@ este
 esteja
 estes
 estética
+estilização
 Estilização
 estilizações
 estilo
@@ -2273,13 +2273,11 @@ Estruturação
 estruturada
 estruturadas
 Estruturadas
-estruturado
 estrutural
 Estrutural
 estruturalmente
 estruturas
 estudante
-estudantis
 estudei
 estudos
 etapa
@@ -2540,6 +2538,7 @@ FFyORv
 fica
 ficar
 Ficção
+fidelidade
 FIFO
 fila
 Fila
@@ -2606,11 +2605,9 @@ flood
 flow
 Flow
 Flowchart
-flows
 Floyd
 fluid
 fluida
-fluída
 fluídas
 fluídos
 Flutuante
@@ -2618,6 +2615,7 @@ Flutuantes
 fluxo
 Fluxo
 fluxos
+focada
 focado
 focados
 focando
@@ -2636,12 +2634,14 @@ Following
 following
 fone
 font
+FontAwesome
 fontcolor
 fonte
 Fonte
-Fontes
 fontes
+Fontes
 fontFamily
+Fonts
 fonts
 fontSize
 fontWeight
@@ -2707,7 +2707,6 @@ found
 Found
 FOUND
 foundation
-Foundational
 four
 Foz
 FPS
@@ -2853,8 +2852,8 @@ Gerenciamento
 gerenciamento
 gerenciar
 gerenciem
-Gestão
 gestão
+Gestão
 gestor
 GET
 get
@@ -2922,9 +2921,9 @@ GPS
 GPU
 gradDark
 Grade
+grade
 gradient
 Gradientes
-grading
 gradLight
 Graduação
 graduação
@@ -2943,6 +2942,7 @@ Grep
 grep
 grid
 Grid
+grids
 grounded
 group
 grouping
@@ -3117,6 +3117,8 @@ IconComponent
 Ícone
 ícones
 iconHref
+iconografia
+iconography
 IconProps
 icons
 Icons
@@ -3129,8 +3131,8 @@ identificar
 Identificar
 identificou
 Identifique
-IDENTITY
 identity
+IDENTITY
 idioma
 Idioma
 idiomas
@@ -3174,8 +3176,8 @@ implementadas
 implementados
 implementando
 Implementar
-implementation
 Implementation
+implementation
 Implemente
 Implemented
 import
@@ -3379,6 +3381,7 @@ interesse
 interest
 Interestelar
 interface
+Interface
 interfaces
 Interfaces
 intermediário
@@ -3412,7 +3415,6 @@ introdução
 introduced
 introduzidos
 introduzir
-intuitiva
 intuitive
 intuitivo
 invalid
@@ -3738,8 +3740,8 @@ logger
 logging
 logic
 Logic
-Lógica
 lógica
+Lógica
 logicamente
 login
 logistics
@@ -3833,6 +3835,8 @@ mar
 marathon
 maratona
 Maravilhas
+marca
+marcação
 marcações
 marcadores
 marcados
@@ -3844,7 +3848,6 @@ Markdown
 markdown
 market
 markets
-Markup
 markup
 mas
 Mas
@@ -3882,6 +3885,7 @@ Maximum
 Maybe
 mechanics
 media
+Media
 médio
 medium
 meio
@@ -3907,6 +3911,7 @@ menu
 Menu
 menuButton
 MenuIcon
+menus
 mercado
 mercy
 mesma
@@ -3995,7 +4000,6 @@ Modeling
 modeling
 Modelo
 modern
-Modern
 moderna
 modernas
 Modernas
@@ -4146,7 +4150,6 @@ need
 needed
 needs
 negócio
-Negócio
 negócios
 Negócios
 negrito
@@ -4401,7 +4404,6 @@ ordering
 org
 organic
 orgânico
-Organização
 organização
 Organizações
 organizada
@@ -4633,7 +4635,6 @@ period
 Período
 período
 permaneça
-permission
 Permissions
 permissões
 permita
@@ -4954,9 +4955,7 @@ product
 production
 Production
 Productivity
-productivity
 Produtividade
-produtividade
 produtos
 Professional
 professional
@@ -4975,7 +4974,6 @@ Profundidade
 profundidade
 profundo
 profundos
-program
 Programação
 programação
 programming
@@ -5467,11 +5465,11 @@ responsiva
 responsivas
 responsive
 Responsive
-responsiveness
-responsividade
+Responsiveness
 Responsividade
-Responsivo
+responsividade
 responsivo
+Responsivo
 Resposta
 resposta
 respostas
@@ -5541,7 +5539,6 @@ risca
 risk
 Risk
 RLS
-Robô
 robô
 robôs
 Robot
@@ -5663,6 +5660,7 @@ scout
 Scout
 scratch
 screen
+screens
 script
 Script
 scripts
@@ -5748,8 +5746,9 @@ semântica
 semânticas
 semântico
 Semântico
-semânticos
+Semantics
 semelhante
+semester
 semibold
 Sempre
 sempre
@@ -5856,7 +5855,6 @@ showing
 Shows
 shows
 shrink
-side
 sIdx
 Siga
 sigilo
@@ -5984,6 +5982,7 @@ SOLID
 Solid
 sólida
 solidez
+Solidified
 solidity
 Sólido
 sólido
@@ -5995,7 +5994,6 @@ soluções
 Solution
 solution
 solutions
-Solutions
 some
 somente
 sometimes
@@ -6054,7 +6052,6 @@ standalone
 Standalone
 standardized
 Standardizing
-standards
 star
 Star
 start
@@ -6097,6 +6094,8 @@ story
 Story
 storytelling
 Straits
+Streaming
+streaming
 streamlined
 Streamlined
 stretch
@@ -6112,7 +6111,6 @@ strokeLinejoin
 strokeWidth
 strong
 Structural
-structure
 Structure
 structured
 Structured
@@ -6124,8 +6122,9 @@ stuff
 Stupid
 style
 Style
-Styling
+stylesheets
 styling
+Styling
 sua
 Sua
 suas
@@ -6137,7 +6136,6 @@ subagente
 subagents
 subida
 subjacentes
-subjects
 submeter
 submetidas
 submit
@@ -6237,7 +6235,6 @@ take
 taking
 tamanho
 Tamanho
-tamanhos
 também
 Também
 tanto
@@ -6304,6 +6301,7 @@ tema
 Tema
 TEMAS
 temas
+temática
 temático
 tempDir
 template
@@ -6374,6 +6372,7 @@ their
 theme
 Theme
 themeColor
+themed
 ThemeMoonIcon
 ThemeProvider
 themes
@@ -6608,7 +6607,6 @@ tudo
 TUDO
 Turbopack
 turbopack
-turmas
 Turned
 Tutor
 twice
@@ -6631,6 +6629,7 @@ TypeScript
 typing
 typographic
 typography
+Typography
 Ubuntu
 UID
 uid
@@ -6753,8 +6752,8 @@ valid
 válida
 Valida
 valida
-Validação
 validação
+Validação
 validações
 Validações
 Validando
@@ -6769,8 +6768,6 @@ válidos
 valor
 Valorant
 value
-vanilla
-Vanilla
 Vantagens
 var
 varejo
@@ -6879,7 +6876,6 @@ VLANs
 Você
 você
 volta
-voltados
 Voltar
 Volte
 volume
@@ -6933,6 +6929,7 @@ weekly
 weight
 welcome
 Welcome
+well
 were
 weren
 whack
@@ -6985,8 +6982,8 @@ WORKDIR
 worked
 Worker
 worker
-workflow
 Workflow
+workflow
 Workflows
 workflows
 WorkIcon

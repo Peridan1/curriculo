@@ -83,7 +83,7 @@ export default function AboutView({ lang, dict }: AboutViewProps) {
         { slug: "investment-manager", type: lang === "pt" ? "Acadêmico / POO" : "Academic / OOP" },
         { slug: "chopits", type: lang === "pt" ? "Acadêmico / React + Vite" : "Academic / React + Vite" },
         { slug: "e-script-website", type: lang === "pt" ? "Open Source / Web" : "Open Source / Web" },
-        { slug: "alfaplus", type: lang === "pt" ? "Acadêmico / PHP" : "Academic / PHP" },
+        { slug: "alfaplus", type: lang === "pt" ? "Acadêmico / HTML + CSS" : "Academic / HTML + CSS" },
         { slug: "site-vitrine", type: lang === "pt" ? "Open Source / HTML + CSS" : "Open Source / HTML + CSS" },
     ];
 
