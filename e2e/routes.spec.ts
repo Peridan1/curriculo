@@ -19,7 +19,7 @@ test.describe("Rotas Principais e Redirecionamentos", () => {
     test("carrega a Página Sobre (/pt/sobre)", async ({ page }) => {
         await page.goto("/pt/sobre");
         await expect(page.locator("h1")).toContainText("Sobre Mim");
-        await expect(page.getByText(/Thiago Dalfito/i)).toBeVisible();
+        await expect(page.getByText(/Thiago Dalfito/i).first()).toBeVisible();
     });
 
     test("carrega a Página Sobre em Inglês (/en/sobre)", async ({ page }) => {
