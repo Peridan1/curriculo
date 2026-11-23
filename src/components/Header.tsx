@@ -109,13 +109,13 @@ export default function Header({ dict }: HeaderProps) {
                     <div className="size-10 bg-linear-to-br from-cyan-400 to-emerald-500 rounded-xl flex items-center justify-center text-slate-950 font-black shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-transform">
                         <TerminalIcon className="size-5" />
                     </div>
-                    <h2 className="text-cyan-700 dark:text-cyan-400 text-xl font-black tracking-tight group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
+                    <span className="text-cyan-700 dark:text-cyan-400 text-xl font-black tracking-tight group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
                         Peridan<span className="text-slate-950 dark:text-slate-100">.dev</span>
-                    </h2>
+                    </span>
                 </Link>
 
                 {/* Menu de Navegação Principal (Desktop) */}
-                <nav className="hidden md:flex items-center gap-7" aria-label="Navegação principal">
+                <nav className="hidden md:flex items-center gap-7" aria-label={currentLang === "pt" ? "Navegação principal" : "Main navigation"}>
                     <Link
                         className="text-slate-950 dark:text-slate-200 hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors text-sm font-black tracking-tight"
                         href={`/${currentLang}`}
@@ -161,7 +161,7 @@ export default function Header({ dict }: HeaderProps) {
                             WebkitAppearance: "none",
                             MozAppearance: "none",
                         }}
-                        aria-label="Selecionar Idioma"
+                        aria-label={currentLang === "pt" ? "Selecionar Idioma" : "Select Language"}
                     >
                         <option value="pt" className="text-slate-900 bg-white dark:text-slate-100 dark:bg-slate-900">
                             🇧🇷 PT
@@ -186,7 +186,15 @@ export default function Header({ dict }: HeaderProps) {
                         onClick={toggleMobileMenu}
                         aria-expanded={isMobileMenuOpen}
                         aria-controls="mobile-navigation"
-                        aria-label={isMobileMenuOpen ? "Fechar menu de navegação" : "Abrir menu de navegação"}
+                        aria-label={
+                            isMobileMenuOpen
+                                ? currentLang === "pt"
+                                    ? "Fechar menu de navegação"
+                                    : "Close navigation menu"
+                                : currentLang === "pt"
+                                  ? "Abrir menu de navegação"
+                                  : "Open navigation menu"
+                        }
                         className="md:hidden size-10 rounded-xl bg-slate-200 dark:bg-slate-900 border border-slate-300 dark:border-cyan-500/30 text-slate-900 dark:text-slate-100 flex items-center justify-center hover:border-cyan-500 transition-colors cursor-pointer"
                     >
                         {isMobileMenuOpen ? <CloseIcon className="size-5" /> : <MenuIcon className="size-5" />}
@@ -200,7 +208,7 @@ export default function Header({ dict }: HeaderProps) {
                     id="mobile-navigation"
                     className="md:hidden border-b border-slate-300/80 dark:border-cyan-500/20 bg-slate-100/95 dark:bg-slate-950/95 backdrop-blur-2xl px-6 py-6 animate-in slide-in-from-top-4 duration-200"
                 >
-                    <nav className="flex flex-col gap-4" aria-label="Navegação mobile">
+                    <nav className="flex flex-col gap-4" aria-label={currentLang === "pt" ? "Navegação mobile" : "Mobile navigation"}>
                         <Link
                             href={`/${currentLang}`}
                             onClick={closeMobileMenu}

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Header from "../../../components/Header";
 import Footer from "../../../components/Footer";
 import CookieBanner from "../../../components/CookieBanner";
+import Image from "next/image";
 import Link from "next/link";
 import {
     ArrowRightIcon,
@@ -86,7 +87,7 @@ export default async function ProjectsHub({
             <section className="grow pt-32 pb-24 px-6 max-w-300 mx-auto w-full">
                 <div className="flex flex-col items-center text-center mb-16">
                     <span className="text-xs font-black uppercase tracking-widest text-cyan-600 dark:text-cyan-400 mb-2">
-                        Galeria de Sistemas
+                        {lang === "pt" ? "Galeria de Sistemas" : "Systems Gallery"}
                     </span>
                     <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-4 bg-linear-to-r from-cyan-600 via-teal-600 to-emerald-600 dark:from-cyan-400 dark:via-teal-300 dark:to-emerald-400 bg-clip-text text-transparent">
                         {dict.projectsSection.hubTitle}
@@ -105,13 +106,15 @@ export default async function ProjectsHub({
                                 key={slug}
                                 className="group bg-white dark:bg-slate-900/70 rounded-3xl overflow-hidden border border-slate-200 dark:border-cyan-500/15 hover:border-cyan-500/50 hover:shadow-2xl hover:shadow-cyan-500/10 transition-all flex flex-col backdrop-blur-xl shadow-sm"
                             >
-                                <div
-                                    className="aspect-video bg-cover bg-center overflow-hidden relative bg-slate-200 dark:bg-slate-800"
-                                    style={{
-                                        backgroundImage: `url('${project.image}')`,
-                                    }}
-                                >
-                                    <div className="w-full h-full bg-slate-950/20 dark:bg-slate-950/40 group-hover:bg-transparent transition-all duration-500"></div>
+                                <div className="aspect-video overflow-hidden relative bg-slate-200 dark:bg-slate-800">
+                                    <Image
+                                        src={project.image}
+                                        alt={project.title}
+                                        fill
+                                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                        className="object-cover"
+                                    />
+                                    <div className="absolute inset-0 bg-slate-950/20 dark:bg-slate-950/40 group-hover:bg-transparent transition-all duration-500"></div>
 
                                     {/* Badges de Status */}
                                     <div className="absolute top-4 right-4 z-10 flex gap-2">

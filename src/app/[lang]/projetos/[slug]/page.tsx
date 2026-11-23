@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "../../../../components/Header";
 import Footer from "../../../../components/Footer";
 import CookieBanner from "../../../../components/CookieBanner";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -50,13 +51,25 @@ function getTechAnchor(tag: string): string | null {
     if (t.includes("php") || t.includes("laravel") || t.includes("slim") || t.includes("mysql") || t.includes("mvc")) {
         return "php";
     }
-    if (t.includes("docker") || t.includes("linux")) {
+    if (t.includes("docker") || t.includes("linux") || t.includes("redis")) {
         return "docker";
     }
-    if (t.includes("react") || t.includes("next") || t.includes("typescript") || t.includes("javascript")) {
+    if (
+        t.includes("react") ||
+        t.includes("next") ||
+        t.includes("typescript") ||
+        t.includes("javascript") ||
+        t.includes("node") ||
+        t.includes("vite") ||
+        t.includes("bootstrap") ||
+        t.includes("html") ||
+        t.includes("css") ||
+        t.includes("seo") ||
+        t.includes("ui/ux")
+    ) {
         return "frontend";
     }
-    if (t.includes("python") || t.includes("pandas") || t.includes("automação") || t.includes("etl")) {
+    if (t.includes("python") || t.includes("pandas") || t.includes("polars") || t.includes("automação") || t.includes("etl")) {
         return "python";
     }
     if (t.includes("tailwind")) {
@@ -178,12 +191,15 @@ export default async function ProjectTemplate({
 
                 {/* Imagem de Destaque */}
                 {projectData.image ? (
-                    <div
-                        className="w-full aspect-video bg-cover bg-center rounded-3xl border border-slate-200 dark:border-cyan-500/20 mb-10 overflow-hidden shadow-2xl shadow-cyan-500/10 relative"
-                        style={{
-                            backgroundImage: `url('${projectData.image}')`,
-                        }}
-                    >
+                    <div className="w-full aspect-video rounded-3xl border border-slate-200 dark:border-cyan-500/20 mb-10 overflow-hidden shadow-2xl shadow-cyan-500/10 relative bg-slate-200 dark:bg-slate-800">
+                        <Image
+                            src={projectData.image}
+                            alt={projectData.title}
+                            fill
+                            priority
+                            sizes="(max-width: 1024px) 100vw, 960px"
+                            className="object-cover"
+                        />
                         <div className="absolute top-4 right-4 z-10 flex gap-2">
                             {projectData.liveUrl && (
                                 <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-600/90 text-white text-xs font-extrabold shadow-md backdrop-blur-xs">
@@ -216,9 +232,9 @@ export default async function ProjectTemplate({
                 {/* Descrições e Desafios com Contraste Alto */}
                 <div className="space-y-6 text-slate-900 dark:text-slate-200 leading-relaxed text-base sm:text-lg font-medium">
                     <p>{projectData.description}</p>
-                    <h3 className="text-2xl font-black text-cyan-800 dark:text-cyan-400 mt-8">
+                    <h2 className="text-2xl font-black text-cyan-800 dark:text-cyan-400 mt-8">
                         {projectData.challengesTitle}
-                    </h3>
+                    </h2>
                     <p>{projectData.challenges}</p>
                 </div>
 
@@ -226,9 +242,9 @@ export default async function ProjectTemplate({
                 <div className="mt-10 space-y-6">
                     {projectData.impact && (
                         <div className="p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-950 dark:text-emerald-200">
-                            <h4 className="font-black text-lg mb-2">
+                            <h3 className="font-black text-lg mb-2">
                                 {lang === "pt" ? "Impacto & Resultados" : "Impact & Results"}
-                            </h4>
+                            </h3>
                             <p className="text-base opacity-95 leading-relaxed font-normal">
                                 {projectData.impact}
                             </p>
@@ -237,9 +253,9 @@ export default async function ProjectTemplate({
 
                     {projectData.lessons && (
                         <div className="p-6 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-950 dark:text-cyan-200">
-                            <h4 className="font-black text-lg mb-2">
+                            <h3 className="font-black text-lg mb-2">
                                 {lang === "pt" ? "Lições Aprendidas" : "Lessons Learned"}
-                            </h4>
+                            </h3>
                             <p className="text-base opacity-95 leading-relaxed font-normal">
                                 {projectData.lessons}
                             </p>
@@ -248,9 +264,9 @@ export default async function ProjectTemplate({
 
                     {projectData.stackDetail && projectData.stackDetail.length > 0 && (
                         <div className="p-6 rounded-2xl bg-slate-100 dark:bg-slate-900/80 border border-slate-300 dark:border-cyan-500/20">
-                            <h4 className="font-black text-lg mb-3 text-slate-900 dark:text-slate-100">
+                            <h3 className="font-black text-lg mb-3 text-slate-900 dark:text-slate-100">
                                 {lang === "pt" ? "Stack & Componentes de Engenharia" : "Stack & Engineering Components"}
-                            </h4>
+                            </h3>
                             <ul className="list-disc list-inside space-y-1.5 text-sm text-slate-800 dark:text-slate-300 font-medium">
                                 {projectData.stackDetail.map((detail, dIdx) => (
                                     <li key={dIdx}>{detail}</li>
@@ -294,11 +310,11 @@ export default async function ProjectTemplate({
                         <div className="w-full p-6 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-900 dark:text-amber-200 flex items-start gap-4">
                             <ShieldIcon className="size-6 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
                             <div>
-                                <h4 className="font-bold text-base mb-1">
+                                <h3 className="font-bold text-base mb-1">
                                     {lang === "pt"
                                         ? "Sistema Corporativo de Uso Interno"
                                         : "Internal Corporate System"}
-                                </h4>
+                                </h3>
                                 <p className="text-sm opacity-90 leading-relaxed font-normal">
                                     {lang === "pt"
                                         ? "Este software opera exclusivamente na infraestrutura privada da Prefeitura Municipal de Umuarama. Código-fonte e acesso externo são restritos por diretrizes institucionais de segurança e sigilo de dados públicos."
@@ -312,11 +328,11 @@ export default async function ProjectTemplate({
                         <div className="w-full p-6 rounded-2xl bg-indigo-500/10 border border-indigo-500/30 text-indigo-900 dark:text-indigo-200 flex items-start gap-4">
                             <CodeIcon className="size-6 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5" />
                             <div>
-                                <h4 className="font-bold text-base mb-1">
+                                <h3 className="font-bold text-base mb-1">
                                     {lang === "pt"
                                         ? "Projeto em Fase de Refatoração e Evolução Contínua"
                                         : "Project in Continuous Evolution & Refactoring"}
-                                </h4>
+                                </h3>
                                 <p className="text-sm opacity-90 leading-relaxed font-normal">
                                     {lang === "pt"
                                         ? "Esta aplicação está recebendo melhorias ativas de arquitetura e desacoplamento de microserviços. O repositório reflete o estado de integração em andamento."

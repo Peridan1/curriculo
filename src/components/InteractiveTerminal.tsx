@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { TerminalIcon } from "./icons";
 
@@ -71,6 +72,16 @@ export default function InteractiveTerminal({ dict, lang }: TerminalProps) {
     const terminalBodyRef = useRef<HTMLDivElement>(null);
     const inputRef = useRef<HTMLInputElement>(null);
     const entryIdRef = useRef(0);
+    const redirectTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+    // Cancela redirecionamento pendente ao desmontar o terminal
+    useEffect(() => {
+        return () => {
+            if (redirectTimerRef.current) {
+                clearTimeout(redirectTimerRef.current);
+            }
+        };
+    }, []);
 
     // Rola para o final do terminal ao adicionar histórico
     useEffect(() => {
@@ -158,7 +169,10 @@ export default function InteractiveTerminal({ dict, lang }: TerminalProps) {
                     linkUrl: `/${lang}/curriculo`,
                     linkText: "📄 " + (lang === "pt" ? "Abrir Currículo Completo" : "Open Full Resume"),
                 });
-                setTimeout(() => {
+                if (redirectTimerRef.current) {
+                    clearTimeout(redirectTimerRef.current);
+                }
+                redirectTimerRef.current = setTimeout(() => {
                     router.push(`/${lang}/curriculo`);
                 }, 1000);
                 break;
@@ -414,12 +428,12 @@ export default function InteractiveTerminal({ dict, lang }: TerminalProps) {
                             {item.text}
                             {item.linkUrl && item.linkText && (
                                 <div className="mt-2">
-                                    <a
+                                    <Link
                                         href={item.linkUrl}
                                         className="inline-flex items-center gap-1.5 text-emerald-400 font-bold hover:underline bg-emerald-950/40 px-3 py-1.5 rounded-lg border border-emerald-500/30 transition-all hover:scale-105"
                                     >
                                         {item.linkText}
-                                    </a>
+                                    </Link>
                                 </div>
                             )}
                         </div>
@@ -434,6 +448,7 @@ export default function InteractiveTerminal({ dict, lang }: TerminalProps) {
                 </span>
                 {shortcutChips.map((chip) => (
                     <button
+                        type="button"
                         key={chip.cmd}
                         onClick={() => handleExecuteCommand(chip.cmd)}
                         className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-slate-800 hover:bg-cyan-500/20 text-cyan-300 hover:text-cyan-200 border border-slate-700 hover:border-cyan-400/50 transition-all cursor-pointer shrink-0"
@@ -457,7 +472,8 @@ export default function InteractiveTerminal({ dict, lang }: TerminalProps) {
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
                     placeholder={t.inputPlaceholder}
-                    className="grow bg-transparent text-slate-100 placeholder:text-slate-600 text-xs sm:text-sm font-mono outline-none border-none"
+                    aria-label={lang === "pt" ? "Entrada de comando do terminal" : "Terminal command input"}
+                    className="grow bg-transparent text-slate-100 placeholder:text-slate-400 text-xs sm:text-sm font-mono outline-none border-none"
                     autoCapitalize="none"
                     autoComplete="off"
                     spellCheck="false"

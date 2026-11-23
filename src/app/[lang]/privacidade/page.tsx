@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Header from "../../../components/Header";
 import Footer from "../../../components/Footer";
+import CookieBanner from "../../../components/CookieBanner";
 import Link from "next/link";
 import { ArrowLeftIcon } from "../../../components/icons";
 
@@ -29,6 +30,11 @@ export async function generateMetadata({
     return {
         title: `${dict.privacyPage.title} | Daniel Satel Pereira`,
         description: dict.privacyPage.subtitle,
+        openGraph: {
+            title: `${dict.privacyPage.title} | Daniel Satel Pereira`,
+            description: dict.privacyPage.subtitle,
+            type: "website",
+        },
     };
 }
 
@@ -119,6 +125,7 @@ export default async function PrivacyPage({
             </section>
 
             <Footer dict={dict} lang={lang} />
+            <CookieBanner dict={dict} lang={lang} />
         </main>
     );
 }

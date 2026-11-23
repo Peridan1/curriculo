@@ -79,9 +79,12 @@ export default function AboutView({ lang, dict }: AboutViewProps) {
         { slug: "jf-informatica", type: lang === "pt" ? "Freelance / Produção" : "Freelance / Production" },
         { slug: "bem-digital", type: lang === "pt" ? "Acadêmico / Extensão" : "Academic / Extension" },
         { slug: "bolao-copa", type: lang === "pt" ? "Hackathon / UniALFA" : "Hackathon / UniALFA" },
-        { slug: "hotsite-unialfa", type: lang === "pt" ? "Acadêmico / Refatoração" : "Academic / Refactoring" },
+        { slug: "hotsite-unialfa", type: lang === "pt" ? "Acadêmico / Multi-Stack" : "Academic / Multi-Stack" },
         { slug: "investment-manager", type: lang === "pt" ? "Acadêmico / POO" : "Academic / OOP" },
-        { slug: "chopits", type: lang === "pt" ? "Acadêmico / Next.js" : "Academic / Next.js" },
+        { slug: "chopits", type: lang === "pt" ? "Acadêmico / React + Vite" : "Academic / React + Vite" },
+        { slug: "e-script-website", type: lang === "pt" ? "Open Source / Web" : "Open Source / Web" },
+        { slug: "alfaplus", type: lang === "pt" ? "Acadêmico / PHP" : "Academic / PHP" },
+        { slug: "site-vitrine", type: lang === "pt" ? "Open Source / HTML + CSS" : "Open Source / HTML + CSS" },
     ];
 
     return (
@@ -282,7 +285,7 @@ export default function AboutView({ lang, dict }: AboutViewProps) {
                 </div>
 
                 {/* Bloco de Música & Playlist com Link */}
-                <div className="bg-linear-to-r from-cyan-500/10 via-slate-900/60 to-purple-500/10 rounded-3xl p-8 border border-cyan-500/20 backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-6">
+                <div className="bg-linear-to-r from-cyan-500/10 via-white/80 dark:via-slate-900/60 to-purple-500/10 rounded-3xl p-8 border border-cyan-500/20 backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-6">
                     <div className="max-w-xl text-center md:text-left">
                         <h3 className="text-xl font-black text-slate-950 dark:text-slate-100 mb-2 flex items-center justify-center md:justify-start gap-2">
                             🎧 {aboutPage.hobbies.music.title}
@@ -323,7 +326,7 @@ export default function AboutView({ lang, dict }: AboutViewProps) {
                                     <th className="py-4 px-6">{aboutPage.techMatrix.projectColumn}</th>
                                     <th className="py-4 px-6">{aboutPage.techMatrix.typeColumn}</th>
                                     <th className="py-4 px-6">{aboutPage.techMatrix.techColumn}</th>
-                                    <th className="py-4 px-6 text-right">Ação</th>
+                                    <th className="py-4 px-6 text-right">{lang === "pt" ? "Ação" : "Action"}</th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-slate-200 dark:divide-slate-800 text-sm">
