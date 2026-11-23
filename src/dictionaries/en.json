@@ -325,32 +325,32 @@
         "fleet-manager": {
             "featured": true,
             "title": "Fleet Control System & Python Data Analysis",
-            "shortDescription": "Dockerized enterprise system for public logistics management in the Municipality of Umuarama, integrated with a Python robot for spreadsheet data mining and analytics.",
+            "shortDescription": "Containerized enterprise system (Laravel 12 + Redis + Python/Polars Worker) for yard logistics, fleet audit, and GPS telemetry at the Municipality of Umuarama.",
             "tags": [
-                "Laravel",
-                "Docker / Sail",
-                "Python (Pandas)",
-                "MySQL",
-                "Automation"
+                "Laravel 12",
+                "Redis",
+                "Python (Polars)",
+                "MySQL 8",
+                "Docker / Sail"
             ],
             "image": "/images/projects/fleet-manager.jpg",
             "period": "Public Sector – Municipality of Umuarama",
-            "description": "Robust internal system developed to manage municipal fleet dispatch, drivers, public yards, and fuel expenditure at the Municipality of Umuarama. The application evolved with the integration of an automated Python data analysis pipeline to process raw log spreadsheets.",
-            "challengesTitle": "Hybrid Laravel + Python Integration & Data Processing",
-            "challenges": "Developed a Python robot (using Pandas and OpenPyXL) to parse, sanitize, and statistically analyze raw fuel and odometer logs, detecting consumption anomalies and generating executive analytical reports for public expenditure savings. Backend structured in Laravel with Docker/Sail for absolute reliability.",
+            "description": "Robust internal system (v1.7.0) developed to manage vehicle dispatches, fleets, drivers, audit logs, and fuel expenditure at the Municipality of Umuarama. The application evolved into an event-driven architecture powered by Redis, runtime module Kill Switch, and an asynchronous GPS telemetry pipeline.",
+            "challengesTitle": "Event-Driven Architecture (Laravel 12 + Redis + Python/Polars)",
+            "challenges": "Engineered an asynchronous Python worker consuming a FIFO Redis queue (Polars, PyArrow, and XlsxWriter) to process fuel, odometer, and Inviocar telemetry reports without blocking the web tier. Includes a runtime module Kill Switch, Sanctum, Spatie Activitylog with JSON inspector, DomPDF, role-based MkDocs manuals, and 34 PHPUnit + pytest suites.",
             "liveUrl": null,
             "repoUrl": null,
             "isInternal": true,
             "inDevelopment": false,
             "backButton": "Back to Home",
-            "impact": "Complete automation of refueling and odometer data consolidation, providing reliable analytics that support municipal fuel expenditure reduction.",
-            "lessons": "The necessity of decoupling heavy ETL pipelines into asynchronous Python scripts and containerizing the stack with Docker/Sail for absolute reproducibility.",
+            "impact": "Complete automation of refueling and GPS telemetry report consolidation with traceable auditing and continuous reliability backed by PHPUnit and pytest suites.",
+            "lessons": "Decoupling heavy ETL workloads into a Polars-powered Python worker via Redis while maintaining living role-based documentation ensures scalability and operational safety.",
             "stackDetail": [
-                "Laravel 12 (MVC)",
-                "Docker & Docker Compose",
-                "Python (Pandas, OpenPyXL)",
-                "Relational MySQL",
-                "Tailwind CSS"
+                "Laravel 12 + PHP 8.3 (Docker/Sail)",
+                "Python 3.12 Worker (Polars, PyArrow, XlsxWriter)",
+                "Redis (Async Queue & Module Cache)",
+                "MySQL 8, Sanctum, Spatie Activitylog & DomPDF",
+                "Automated Tests (PHPUnit & pytest)"
             ]
         },
         "jf-informatica": {
@@ -418,7 +418,7 @@
         "bolao-copa": {
             "featured": false,
             "title": "World Cup Pool • React Native & Spring Boot",
-            "shortDescription": "Mobile app and API built during an academic Hackathon for sports betting and score predictions with React Native and Java Spring Boot.",
+            "shortDescription": "Mobile app (Expo) and Thymeleaf admin panel integrated with a Java Spring Boot JWT API and MySQL 8.",
             "tags": [
                 "React Native",
                 "Java",
@@ -428,41 +428,59 @@
             ],
             "image": "/images/projects/bolao-copa.jpg",
             "period": "Academic Hackathon – UniALFA",
-            "description": "Mobile client-server solution created in a hackathon coding marathon for sports score predictions during the World Cup. Connects a reactive mobile app to a robust Java backend.",
-            "challengesTitle": "Mobile React Native & Spring Boot Integration",
-            "challenges": "High-velocity development under tight deadlines: engineering RESTful endpoints in Java with Spring Boot for scoring algorithms, consumed by a React Native interface.",
+            "description": "Multi-platform solution built during a hackathon coding marathon for World Cup score predictions. Connects a React Native/Expo mobile app, a Thymeleaf SSR admin dashboard, and a Java Spring Boot RESTful backend powered by MySQL 8.",
+            "challengesTitle": "3-in-1 Ecosystem: Expo Mobile, Thymeleaf Admin & Spring Boot",
+            "challenges": "Rapid delivery of a secure RESTful API with Spring Security and JWT, batch score recalculation (10 pts exact score / 5 pts match outcome), tie-breaker rules, password recovery via Spring Mail, and automatic database seeding in Docker Compose.",
             "liveUrl": null,
             "repoUrl": "https://github.com/Keltton/Projeto-Bolao-Unialfa",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Back to Home"
+            "backButton": "Back to Home",
+            "impact": "Delivered a full ecosystem (mobile app, web admin panel, and secure REST API) within the hackathon deadline, ready to run via Docker Compose.",
+            "lessons": "Fast integration across Spring Boot 4, Thymeleaf SSR, and React Native/Expo sharing JWT authentication and consistent scoring logic.",
+            "stackDetail": [
+                "Java 21 & Spring Boot 4 (Security + JWT)",
+                "React Native & Expo Router (Mobile / Web)",
+                "Thymeleaf + Bootstrap 5 Admin Panel",
+                "MySQL 8 & Automated Database Seeder",
+                "Docker Compose"
+            ]
         },
         "hotsite-unialfa": {
             "featured": false,
-            "title": "UniALFA Hotsite • Hybrid Multi-Stack",
-            "shortDescription": "Academic event portal integrating PHP front-end with Node.js and Java microservices and APIs, currently undergoing continuous refactoring.",
+            "title": "UniALFA Hotsite • Polyglot Portal v1.0",
+            "shortDescription": "Academic event and digital certificate portal integrating a PHP 8.2 front-end, Node.js/TypeScript REST API, and Java 21 Swing desktop backoffice.",
             "tags": [
-                "Node.js",
-                "Java",
-                "PHP",
-                "RESTful API",
-                "In Progress"
+                "PHP 8.2",
+                "Node.js & TS",
+                "Java 21 Swing",
+                "MySQL 8",
+                "Docker"
             ],
             "image": "/images/projects/hotsite-unialfa.jpg",
-            "period": "Academic Project in Refactoring",
-            "description": "Platform designed to manage event portals, registrations, and ticketing workflows at UniALFA. Combines multiple technology layers connecting a traditional PHP front-end to asynchronous backend services.",
-            "challengesTitle": "Hybrid Architecture & Service Refactoring",
-            "challenges": "Orchestrating communication between Node.js REST endpoints and auxiliary Java modules consumed by the PHP client. Under active enhancement for future public rollout.",
+            "period": "Academic Project v1.0.0 • UniALFA",
+            "description": "Consolidated platform (v1.0.0) built to manage academic event portals, student registrations, and digital certificate issuance at UniALFA. Integrates three distinct technology tiers over a unified MySQL 8 database orchestrated via Docker Compose.",
+            "challengesTitle": "Polyglot Orchestration (PHP + Node/TS + Java Swing) in Docker",
+            "challenges": "Seamless integration across the PHP 8.2/Bootstrap 5 web portal, Node.js 20 + TypeScript + Express + Knex + Zod REST API, and Java 21 Swing desktop backoffice, featuring bcrypt/JWT auth, resilient JDBC connectivity, and single-command Docker startup.",
             "liveUrl": null,
             "repoUrl": "https://github.com/Peridan1/hotsite-unialfa",
             "isInternal": false,
-            "inDevelopment": true,
-            "backButton": "Back to Home"
+            "inDevelopment": false,
+            "backButton": "Back to Home",
+            "impact": "Centralized academic event management and authenticated digital certificate generation in a reproducible multi-stack Docker Compose architecture.",
+            "lessons": "Standardizing REST contracts, enforcing bcrypt/Zod security, and ensuring portability across heterogeneous PHP, Node.js, and Java Swing environments.",
+            "stackDetail": [
+                "PHP 8.2 + Apache + Bootstrap 5.3",
+                "Node.js 20, TypeScript, Express, Knex & Zod",
+                "Java 21 Swing Desktop Backoffice (Fat JAR)",
+                "MySQL 8.0 & phpMyAdmin",
+                "Docker Compose"
+            ]
         },
         "investment-manager": {
             "featured": false,
             "title": "Investment Management System",
-            "shortDescription": "Object-Oriented PHP application with MVC architecture and interactive return charts.",
+            "shortDescription": "Object-Oriented PHP 8.2 application refactored to a custom MVC architecture with CSRF protection, Chart.js, and Docker Compose.",
             "tags": [
                 "PHP OOP",
                 "MVC Architecture",
@@ -471,35 +489,53 @@
             ],
             "image": "/images/projects/investment-manager.jpg",
             "period": "Academic & Hands-on Project",
-            "description": "Application built in Object-Oriented PHP strictly following the MVC (Model-View-Controller) architecture. Enables users to register investments, track performance, and project earnings with dynamic charts.",
-            "challengesTitle": "Object-Oriented Modeling & MVC",
-            "challenges": "Strict separation of concerns across business rules, data persistence, and UI presentation, applying Clean Code, class abstraction, and accurate financial calculations.",
+            "description": "Application built in Object-Oriented PHP and refactored into a clean custom MVC architecture (custom Router, BaseModel, and PDO Singleton). Allows users to track stock purchases, dividends, average cost basis, and return charts.",
+            "challengesTitle": "Legacy Refactoring to Custom MVC & Security",
+            "challenges": "Migrating tightly coupled scripts into clean MVC with friendly routing, CSRF protection, PDO Prepared Statements, financial API integration (AwesomeAPI), and containerized PHP 8.2 + MySQL 8 setup.",
             "liveUrl": null,
-            "repoUrl": "https://github.com/DanielSatelPereira",
+            "repoUrl": "https://github.com/Peridan1/investimentos-php-poo",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Back to Home"
+            "backButton": "Back to Home",
+            "impact": "Turned a coupled academic assignment into a clean, secure, containerized custom MVC codebase grounded in solid OOP principles.",
+            "lessons": "Deep understanding of HTTP routing, PDO, SQL Injection/CSRF prevention, and separation of concerns without framework abstractions.",
+            "stackDetail": [
+                "PHP 8.2 OOP (Custom MVC & Router)",
+                "PDO Singleton & Prepared Statements",
+                "Bootstrap 5 & Chart.js",
+                "MySQL 8.0 & Docker Compose"
+            ]
         },
         "chopits": {
             "featured": false,
-            "title": "Chopits | E-commerce",
-            "shortDescription": "Functional virtual store clone focused on global state management and dynamic routing.",
+            "title": "Chopits | E-commerce SPA",
+            "shortDescription": "React 19, TypeScript, and Vite 7 e-commerce SPA featuring flash deals, wishlist, and an admin panel with price snapshot rollback.",
             "tags": [
+                "React 19",
                 "TypeScript",
-                "React",
-                "Next.js",
-                "Tailwind CSS"
+                "Vite 7",
+                "Bootstrap 5",
+                "Docker"
             ],
             "image": "/images/projects/chopits.jpg",
-            "period": "Academic Project – TypeScript & Next.js",
-            "description": "Robust front-end application built to simulate the purchasing experience of a major e-commerce store, with interactive shopping cart, filtered product listings, and real-time total calculations.",
-            "challengesTitle": "Strict Typing and Performance",
-            "challenges": "Primary focus on strict TypeScript typing throughout the data flow, eliminating runtime errors and creating an ultra-fast UI with React components.",
+            "period": "Academic Project – React 19 & Vite 7",
+            "description": "Robust SPA built with React 19, TypeScript, and Vite 7 simulating a full virtual store with flash deals, discount coupons, wishlist, real-time shopping cart, and an advanced admin panel with KPIs and banner customization.",
+            "challengesTitle": "Resilient SPA, Advanced Admin Panel & Nginx Proxy",
+            "challenges": "Implemented automatic local data fallback when the API is unavailable, inline and bulk price adjustments with snapshot/rollback in the admin panel, change detection via useRef + IntersectionObserver, and Docker containerization with Nginx reverse-proxying JSON-Server.",
             "liveUrl": null,
-            "repoUrl": "https://github.com/DanielSatelPereira/chopits",
+            "repoUrl": "https://github.com/Peridan1/trab-chopits",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Back to Home"
+            "backButton": "Back to Home",
+            "impact": "Smooth storefront shopping and resilient admin operations with API fault tolerance and standardized Docker + Nginx deployment.",
+            "lessons": "Complex state management in React 19, rich admin form workflows, and production reverse proxy routing.",
+            "stackDetail": [
+                "React 19, TypeScript & Vite 7",
+                "React Router v7 & Axios",
+                "Bootstrap 5 & React-Bootstrap",
+                "JSON-Server + Local Fallback",
+                "Docker & Nginx (/api/ Reverse Proxy)"
+            ]
         },
         "e-script-website": {
             "featured": false,
@@ -520,7 +556,14 @@
             "repoUrl": "https://github.com/Peridan1/e-script-website",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Back to Home"
+            "backButton": "Back to Home",
+            "impact": "Clear catalog presentation of developer utilities and automation scripts in a fast, lightweight showcase.",
+            "lessons": "Disciplined semantic HTML markup, mobile-first responsiveness, and modular vanilla JavaScript structure.",
+            "stackDetail": [
+                "Semantic HTML5",
+                "Responsive CSS3",
+                "Vanilla JavaScript (ES6+)"
+            ]
         },
         "alfaplus": {
             "featured": false,
@@ -541,7 +584,14 @@
             "repoUrl": "https://github.com/Peridan1/alfaplus-1balfa24",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Back to Home"
+            "backButton": "Back to Home",
+            "impact": "Early full-cycle academic workflow implementation covering authentication, subjects, and grading.",
+            "lessons": "Foundational server-side PHP logic, form validation, and relational academic data modeling.",
+            "stackDetail": [
+                "PHP",
+                "JavaScript",
+                "HTML5 & CSS3"
+            ]
         },
         "site-vitrine": {
             "featured": false,
@@ -562,7 +612,14 @@
             "repoUrl": "https://github.com/Peridan1/site-vitrine-html-css",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Back to Home"
+            "backButton": "Back to Home",
+            "impact": "Ultra-lightweight institutional showcase delivering instant page loads and strong readability across mobile and desktop viewports.",
+            "lessons": "Mastery of CSS Grid, Flexbox, typographic hierarchy, and zero-dependency web performance optimization.",
+            "stackDetail": [
+                "Semantic HTML5",
+                "CSS3 (Grid & Flexbox)",
+                "Responsive UI/UX"
+            ]
         }
     },
     "footer": {
