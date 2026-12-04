@@ -13,6 +13,10 @@ const dictionaries = {
         import("../../../dictionaries/pt.json").then((module) => module.default),
 };
 
+export function generateStaticParams() {
+    return [{ lang: "pt" }, { lang: "en" }];
+}
+
 export async function generateMetadata({
     params,
 }: {
@@ -30,10 +34,18 @@ export async function generateMetadata({
     return {
         title: `${dict.privacyPage.title} | Daniel Satel Pereira`,
         description: dict.privacyPage.subtitle,
+        alternates: {
+            canonical: `/${lang}/privacidade`,
+            languages: {
+                "pt-BR": "/pt/privacidade",
+                "en-US": "/en/privacidade",
+            },
+        },
         openGraph: {
             title: `${dict.privacyPage.title} | Daniel Satel Pereira`,
             description: dict.privacyPage.subtitle,
             type: "website",
+            images: ["/images/og-cover.png"],
         },
     };
 }
@@ -55,7 +67,7 @@ export default async function PrivacyPage({
 
     return (
         <main className="min-h-screen flex flex-col print:min-h-0 print:block">
-            <Header dict={dict} />
+            <Header dict={{ header: dict.header }} />
 
             <section className="grow pt-32 pb-24 px-6 max-w-220 mx-auto w-full print:pt-0 print:pb-0 print:px-0 print:max-w-none">
                 {/* Botão de Retorno */}
@@ -124,8 +136,8 @@ export default async function PrivacyPage({
                 </article>
             </section>
 
-            <Footer dict={dict} lang={lang} />
-            <CookieBanner dict={dict} lang={lang} />
+            <Footer dict={{ footer: dict.footer, header: dict.header }} lang={lang} />
+            <CookieBanner dict={{ cookieBanner: dict.cookieBanner }} lang={lang} />
         </main>
     );
 }

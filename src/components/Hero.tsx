@@ -144,7 +144,7 @@ export default function Hero({ dict }: HeroProps) {
                                     width={320}
                                     height={320}
                                     className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-100 group-hover:scale-105"
-                                    src="https://lh3.googleusercontent.com/a/ACg8ocKA38c3_AAu3Yq_pxnO-CO1FQX_T5NcvTUZjjuGmn02FFyORv8hHQ=s288-c-no"
+                                    src="/images/avatar.webp"
                                 />
                             </div>
 

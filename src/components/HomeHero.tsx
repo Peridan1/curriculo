@@ -80,12 +80,12 @@ export default function HomeHero({ dict, lang }: HomeHeroProps) {
                     {/* Coluna da Esquerda: Apresentação e Botões Principais */}
                     <div className="w-full lg:w-6/12 flex flex-col justify-between gap-5">
                         {/* Container Principal de Apresentação com Fundo Suave e Legível */}
-                        <div className="p-6 sm:p-8 rounded-3xl bg-white/80 dark:bg-slate-900/70 backdrop-blur-md border border-slate-200 dark:border-cyan-500/20 shadow-sm flex flex-col gap-5 grow justify-between">
+                        <div className="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-slate-900/90 md:bg-white/80 md:dark:bg-slate-900/70 md:backdrop-blur-md border border-slate-200 dark:border-cyan-500/20 shadow-sm flex flex-col gap-5 grow justify-between">
                             <div className="space-y-4">
                                 {/* Badges de Status */}
                                 <div className="flex flex-wrap items-center gap-2">
                                     <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-100 dark:bg-cyan-500/10 text-cyan-950 dark:text-cyan-400 text-xs lg:text-sm font-black uppercase tracking-wider border border-cyan-300 dark:border-cyan-500/30 shadow-xs">
-                                        <span className="size-2 rounded-full bg-emerald-500 animate-ping"></span>
+                                        <span className="size-2 rounded-full bg-emerald-500 md:animate-ping"></span>
                                         {h.badge}
                                     </span>
                                     <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-slate-950 text-slate-950 dark:text-slate-200 text-xs font-bold border border-slate-300 dark:border-white/15 shadow-xs">

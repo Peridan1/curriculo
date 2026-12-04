@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CopyEmailButton from "./CopyEmailButton";
 import {
     TerminalIcon,
     MailIcon,
@@ -84,14 +85,20 @@ export default function Footer({ dict, lang = "pt" }: FooterProps) {
                     {/* Links de Contato e Redes Sociais */}
                     <div className="flex flex-wrap items-center justify-center gap-3">
                         {/* E-mail */}
-                        <a
-                            className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-cyan-500/20 text-slate-900 dark:text-slate-300 hover:text-cyan-700 dark:hover:text-cyan-400 hover:border-cyan-500 transition-all text-xs font-bold shadow-xs hover:shadow-cyan-500/10"
-                            href="mailto:danielsatelpereira@gmail.com"
-                            title={lang === "pt" ? "Enviar E-mail" : "Send Email"}
-                        >
-                            <MailIcon className="size-4 text-cyan-700 dark:text-cyan-400" />
-                            danielsatelpereira@gmail.com
-                        </a>
+                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-cyan-500/20 shadow-xs">
+                            <a
+                                className="flex items-center gap-2 text-slate-900 dark:text-slate-300 hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors text-xs font-bold"
+                                href="mailto:danielsatelpereira@gmail.com"
+                                title={lang === "pt" ? "Enviar E-mail" : "Send Email"}
+                            >
+                                <MailIcon className="size-4 text-cyan-700 dark:text-cyan-400" />
+                                danielsatelpereira@gmail.com
+                            </a>
+                            <CopyEmailButton
+                                email="danielsatelpereira@gmail.com"
+                                lang={lang}
+                            />
+                        </div>
 
                         {/* WhatsApp */}
                         <a
@@ -143,7 +150,7 @@ export default function Footer({ dict, lang = "pt" }: FooterProps) {
                     </div>
 
                     <div className="flex items-center gap-2 text-xs text-cyan-800 dark:text-cyan-400 font-bold">
-                        <span className="size-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        <span className="size-2 rounded-full bg-emerald-500 md:animate-ping"></span>
                         {dict.footer.available || "Disponível para novos projetos e oportunidades"}
                     </div>
                 </div>

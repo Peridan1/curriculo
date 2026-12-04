@@ -4,9 +4,9 @@ import "./globals.css";
 
 const lexend = Lexend({
     subsets: ["latin"],
-    weight: ["400", "500", "600", "700", "800", "900"],
+    weight: ["400", "600", "700", "800"],
     variable: "--font-lexend",
-    display: "optional",
+    display: "swap",
 });
 import { ThemeProvider } from "../components/ThemeProvider";
 import DynamicFavicon from "../components/DynamicFavicon";
@@ -79,12 +79,21 @@ export const metadata: Metadata = {
         title: "Daniel Satel Pereira (Peridan) | Desenvolvedor Full Stack",
         description:
             "Portfólio e currículo de Daniel Satel Pereira. Soluções de alta performance com React, Next.js, TypeScript e Laravel.",
+        images: [
+            {
+                url: "/images/og-cover.png",
+                width: 1200,
+                height: 630,
+                alt: "Daniel Satel Pereira (Peridan) | Desenvolvedor Full Stack",
+            },
+        ],
     },
     twitter: {
         card: "summary_large_image",
         title: "Daniel Satel Pereira (Peridan) | Desenvolvedor Full Stack",
         description:
             "Portfólio e currículo de Daniel Satel Pereira. Soluções de alta performance com React, Next.js, TypeScript e Laravel.",
+        images: ["/images/og-cover.png"],
     },
     robots: {
         index: true,
