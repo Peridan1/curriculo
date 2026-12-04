@@ -115,10 +115,10 @@ export default function Projects({ dict, lang }: ProjectsProps) {
                         willChange: "transform",
                     }}
                 >
-                    {featuredProjects.map(([slug, project]) => (
+                    {featuredProjects.map(([slug, project], index) => (
                         <div
                             key={slug}
-                            className="shrink-0 w-[88vw] sm:w-90 md:w-100 lg:w-105 snap-start group rounded-3xl overflow-hidden border border-slate-200 dark:border-cyan-500/15 bg-white dark:bg-slate-900/70 backdrop-blur-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:shadow-2xl hover:shadow-cyan-500/10 shadow-sm"
+                            className="shrink-0 w-[88vw] sm:w-90 md:w-100 lg:w-105 snap-start group rounded-3xl overflow-hidden border border-slate-200 dark:border-cyan-500/15 bg-white dark:bg-slate-900/90 md:dark:bg-slate-900/70 md:backdrop-blur-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:shadow-2xl hover:shadow-cyan-500/10 shadow-sm"
                         >
                             {/* Imagem do Projeto */}
                             <div className="aspect-video overflow-hidden relative bg-slate-200 dark:bg-slate-800">
@@ -126,6 +126,8 @@ export default function Projects({ dict, lang }: ProjectsProps) {
                                     src={project.image}
                                     alt={project.title}
                                     fill
+                                    priority={index === 0}
+                                    loading={index === 0 ? "eager" : "lazy"}
                                     sizes="(max-width: 640px) 88vw, (max-width: 1024px) 400px, 420px"
                                     className="object-cover"
                                 />
@@ -134,8 +136,8 @@ export default function Projects({ dict, lang }: ProjectsProps) {
                                 {/* Badges de Status */}
                                 <div className="absolute top-4 right-4 z-10 flex gap-2">
                                     {project.liveUrl && (
-                                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-600/90 text-white text-[11px] font-extrabold shadow-md backdrop-blur-xs">
-                                            <span className="size-2 rounded-full bg-white animate-ping inline-block" />
+                                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-600/90 text-white text-[11px] font-extrabold shadow-md">
+                                            <span className="size-2 rounded-full bg-white md:animate-ping inline-block" />
                                             {statusLabels.live}
                                         </span>
                                     )}

@@ -22,12 +22,7 @@ const nextConfig: NextConfig = {
   // Oculta o cabeçalho X-Powered-By por segurança (Fingerprinting protection)
   poweredByHeader: false,
   images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "lh3.googleusercontent.com",
-      },
-    ],
+    formats: ["image/avif", "image/webp"],
   },
 
   // Cabeçalhos HTTP de Segurança recomendados pela OWASP

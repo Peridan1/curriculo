@@ -1,5 +1,4 @@
 AAA
-AAu
 aba
 Abaixo
 abaixo
@@ -66,9 +65,9 @@ Acesse
 acessibilidade
 Acessibilidade
 acessíveis
+acessível
 acesso
 acessou
-ACg
 acho
 Acho
 acima
@@ -99,6 +98,8 @@ actions
 active
 Active
 activeEnv
+activeFilter
+activeIndex
 activeLang
 actively
 Activitylog
@@ -250,6 +251,7 @@ alternador
 alternância
 Alternar
 alternateLocale
+alternateName
 alternates
 alternativa
 altíssimo
@@ -275,6 +277,8 @@ amigáveis
 amigo
 amount
 ampla
+ampliada
+Ampliar
 análise
 Análise
 Analise
@@ -439,7 +443,9 @@ Array
 array
 arrive
 Arrow
+ArrowLeft
 ArrowLeftIcon
+ArrowRight
 ArrowRightIcon
 artefatos
 artesanal
@@ -539,6 +545,7 @@ autenticados
 auth
 authenticated
 authentication
+author
 authority
 Authority
 authors
@@ -575,7 +582,9 @@ Available
 Avançado
 avançado
 Avançados
+avatar
 average
+avif
 Aviso
 AVISO
 avisos
@@ -703,6 +712,7 @@ bloco
 blocos
 bloqueantes
 bloqueia
+bloqueie
 blue
 blur
 Blur
@@ -845,6 +855,7 @@ can
 Can
 Canal
 Cancela
+canonical
 canônicas
 capa
 Capabilities
@@ -853,8 +864,8 @@ Capacidades
 capacidades
 Capstone
 captação
-Captura
 captura
+Captura
 capturam
 Capturar
 capture
@@ -1052,6 +1063,7 @@ cliente
 clientes
 clients
 clip
+clipboard
 clipRule
 clique
 Clone
@@ -1059,6 +1071,7 @@ clone
 Close
 CloseIcon
 closeMobileMenu
+closeModal
 closest
 cloud
 Club
@@ -1335,6 +1348,7 @@ contactMe
 contactText
 contactTitle
 contagem
+contain
 container
 Container
 containerização
@@ -1360,8 +1374,8 @@ Contentful
 Conteúdo
 conteúdo
 conteúdos
-Context
 context
+Context
 Contexto
 contexto
 contextos
@@ -1430,7 +1444,15 @@ cópia
 Cópia
 Copia
 copiadas
+Copiado
+copiar
+Copiar
+copied
+Copied
+Copy
 COPY
+CopyEmailButton
+CopyEmailButtonProps
 copyFileSync
 copyright
 Copyright
@@ -1515,6 +1537,8 @@ Creation
 creation
 Creations
 creations
+CreativeWork
+creativeWorkJsonLd
 creator
 credenciais
 créditos
@@ -1617,6 +1641,7 @@ Dados
 daí
 daily
 Dalfito
+dangerouslySetInnerHTML
 Daniel
 daniel
 danielsatelpereira
@@ -1844,6 +1869,7 @@ diagnóstico
 Diagnóstico
 diagnostics
 diagonais
+dialog
 diamond
 Dica
 Dicas
@@ -1929,6 +1955,7 @@ discovery
 Discovery
 discreta
 discretas
+discreto
 discussão
 Discuta
 disk
@@ -2041,6 +2068,7 @@ Dynamic
 DynamicFavicon
 each
 Each
+eager
 early
 ease
 easter
@@ -2135,6 +2163,7 @@ encouragement
 end
 End
 enData
+endereço
 enDict
 Endpoints
 endpoints
@@ -2158,6 +2187,8 @@ English
 Enhancement
 enjoyed
 enKeys
+Enlarge
+Enlarged
 enObj
 enough
 enPath
@@ -2487,6 +2518,7 @@ explorar
 Explorar
 explore
 Explore
+exploreLabel
 exploring
 Expo
 export
@@ -2602,7 +2634,6 @@ Fev
 fev
 Fevereiro
 ffffff
-FFyORv
 fica
 Fica
 ficar
@@ -2627,9 +2658,15 @@ fillRule
 Filmes
 filmes
 filter
+Filter
+filteredProjects
 filtering
+FilterKey
+filters
+Filtrados
 Filtrar
 filtros
+Filtros
 Fim
 final
 Final
@@ -2668,6 +2705,7 @@ flags
 Flags
 flaky
 flash
+flatMap
 fleet
 Fleet
 flex
@@ -2764,6 +2802,7 @@ formatDetection
 Formato
 formato
 formatos
+formats
 formatting
 formed
 FormEvent
@@ -2787,7 +2826,6 @@ four
 Foz
 FPM
 FPS
-FQX
 fracassada
 Frame
 frame
@@ -2906,6 +2944,7 @@ gcr
 GDPR
 General
 generateMetadata
+generateStaticParams
 generation
 genérica
 genéricos
@@ -2963,8 +3002,8 @@ gIdx
 Girl
 Git
 git
-GitHub
 github
+GitHub
 githubBtn
 GitHubIcon
 gitInit
@@ -3058,6 +3097,7 @@ hall
 hambúrguer
 Hambúrguer
 handleAccept
+handleCopy
 handleExecuteCommand
 handleKeyDown
 handleLanguageChange
@@ -3105,7 +3145,6 @@ Hero
 HeroProps
 heterogêneos
 heterogeneous
-hHQ
 Híbrido
 hidden
 hierarchy
@@ -3154,7 +3193,6 @@ host
 hosted
 hosting
 HOSTNAME
-hostname
 hot
 Hot
 hotsite
@@ -3177,8 +3215,10 @@ HTMLSelectElement
 http
 HTTP
 https
+HTTPS
 hub
 Hub
+HubProjectItem
 hubSubtitle
 hubTitle
 Huge
@@ -3537,6 +3577,7 @@ invocar
 involving
 invoque
 iOS
+isActive
 isArray
 isDark
 isDirectory
@@ -3569,6 +3610,7 @@ Iterations
 jamais
 JAR
 Java
+java
 javascript
 JavaScript
 JDBC
@@ -3579,9 +3621,11 @@ jfinformaticaegames
 job
 JobItem
 jobs
+jobTitle
 Jogos
 jogos
 join
+joined
 Joining
 joining
 jornada
@@ -3740,6 +3784,7 @@ Life
 lifecycle
 light
 Light
+Lightbox
 Lighthouse
 lightweight
 like
@@ -3773,8 +3818,8 @@ linhas
 link
 Link
 Linked
-LinkedIn
 linkedin
+LinkedIn
 linkedinBtn
 LinkedInIcon
 links
@@ -4245,8 +4290,8 @@ navegadores
 navegar
 navigate
 navigation
+navigator
 nColoque
-NcvTUZjjuGmn
 nDigite
 necessárias
 necessário
@@ -4434,7 +4479,6 @@ obviamente
 Obvious
 obvious
 oceanic
-ocKA
 ocorre
 ocorrência
 ocorrer
@@ -4442,6 +4486,7 @@ Oct
 octagon
 October
 Oculta
+oculto
 Ocupa
 odd
 ofereça
@@ -4455,6 +4500,7 @@ offlineGames
 offset
 oficiais
 Oficial
+ogImage
 Olá
 old
 olho
@@ -4507,7 +4553,6 @@ Optimization
 optimization
 option
 Option
-optional
 options
 Options
 orange
@@ -4768,6 +4813,7 @@ Permitidos
 persistência
 Persistência
 persistent
+Person
 personal
 PERSONAL
 Personal
@@ -4776,6 +4822,7 @@ personalizadas
 personalizado
 Personalized
 PersonIcon
+personJsonLd
 pertença
 pesadas
 pesado
@@ -5000,6 +5047,7 @@ Press
 press
 pressa
 pressão
+pressed
 Pressiona
 pressionar
 pressure
@@ -5118,6 +5166,8 @@ projectColumn
 projectData
 ProjectDetail
 projectDir
+ProjectGallery
+ProjectGalleryProps
 ProjectIcon
 ProjectItem
 projectors
@@ -5127,6 +5177,8 @@ projectsBtn
 projectsData
 projectsDetailed
 ProjectsHub
+ProjectsHubGrid
+ProjectsHubGridProps
 projectsList
 projectSlugs
 projectsMap
@@ -5134,6 +5186,7 @@ ProjectsProps
 projectsSection
 projectsText
 ProjectTemplate
+projectTitle
 projetada
 Projeto
 projeto
@@ -5181,6 +5234,7 @@ Provavelmente
 Provedor
 Provides
 providing
+Próxima
 próxima
 Próximo
 proxy
@@ -5227,7 +5281,6 @@ Purpose
 purposes
 push
 Push
-pxnO
 PyArrow
 pytest
 python
@@ -5505,7 +5558,6 @@ reminded
 Remoção
 Remote
 remote
-remotePatterns
 remotes
 remoto
 Remoto
@@ -5680,6 +5732,7 @@ right
 rígidos
 rigorosa
 rigorosas
+ring
 Rings
 risca
 risk
@@ -5776,6 +5829,7 @@ salvaguardas
 Salvar
 salvar
 same
+sameAs
 Sanctum
 Sanitização
 sans
@@ -5813,6 +5867,7 @@ scratch
 screen
 Screen
 screens
+screenshot
 script
 Script
 scripts
@@ -5958,6 +6013,10 @@ sessões
 Set
 SET
 set
+setActiveFilter
+setActiveIndex
+setas
+setCopied
 setCurrentTime
 setHistory
 setInput
@@ -6007,6 +6066,8 @@ showcase
 Showcase
 showcasing
 showing
+showNext
+showPrev
 Shows
 shows
 shrink
@@ -6022,6 +6083,7 @@ Significant
 significativa
 signing
 silence
+silencioso
 sim
 Sim
 simetria
@@ -6193,6 +6255,7 @@ Spend
 split
 spotify
 Spring
+spring
 SQL
 Squircle
 src
@@ -6246,6 +6309,7 @@ stopColor
 stopOpacity
 Stopped
 stopped
+stopPropagation
 Stops
 storage
 Storage
@@ -6266,6 +6330,7 @@ Strict
 strictly
 string
 String
+stringify
 stroke
 strokeDasharray
 strokeLinecap
@@ -6452,6 +6517,7 @@ Técnico
 técnicos
 Técnicos
 tecnologia
+Tecnologia
 Tecnologias
 tecnologias
 tecnológica
@@ -6641,7 +6707,6 @@ Todo
 TODO
 todos
 Todos
-TODOS
 toggle
 toggleMobileMenu
 toggles
@@ -6713,6 +6778,7 @@ traduzidos
 trajectory
 Trajetória
 trajetória
+transferência
 transform
 Transformação
 Transformar
@@ -6774,8 +6840,8 @@ truly
 trunc
 Trust
 trust
-Try
 try
+Try
 tsc
 tsconfig
 tsx
@@ -6888,9 +6954,11 @@ usar
 Usar
 use
 Use
+useCallback
 useEffect
 useFakeTimers
 Useful
+useMemo
 usePathname
 user
 User
@@ -7043,6 +7111,7 @@ visuais
 Visuais
 visual
 visualização
+Visualização
 visualizar
 visually
 visualmente
@@ -7185,6 +7254,7 @@ World
 would
 wrap
 writeFileSync
+writeText
 writing
 wrong
 www
@@ -7218,4 +7288,5 @@ youtube
 zero
 Zero
 Zod
+zoom
 Zoom

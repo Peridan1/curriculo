@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import CopyEmailButton from "./CopyEmailButton";
 import {
     ArrowLeftIcon,
     PrintIcon,
@@ -135,10 +136,11 @@ export default function CurriculumView({ dict, lang }: CurriculumViewProps) {
                             {/* Foto discreta para o CV */}
                             <div className="size-20 rounded-2xl overflow-hidden border-2 border-cyan-500/30 shrink-0 self-start print:hidden">
                                 <Image
-                                    src="https://lh3.googleusercontent.com/a/ACg8ocKA38c3_AAu3Yq_pxnO-CO1FQX_T5NcvTUZjjuGmn02FFyORv8hHQ=s288-c-no"
+                                    src="/images/avatar.webp"
                                     alt="Daniel Satel Pereira"
                                     width={80}
                                     height={80}
+                                    priority
                                     className="w-full h-full object-cover"
                                 />
                             </div>
@@ -148,8 +150,9 @@ export default function CurriculumView({ dict, lang }: CurriculumViewProps) {
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-xs text-slate-800 dark:text-slate-300 font-semibold pt-2 print:grid-cols-2 print:gap-x-6 print:gap-y-1 print:pt-1">
                             <div>📍 {personal.location}</div>
                             <div>🎂 {personal.age} ({personal.status})</div>
-                            <div>
+                            <div className="flex items-center gap-2 flex-wrap">
                                 ✉️ <a href={`mailto:${personal.email}`} className="text-cyan-800 dark:text-cyan-400 hover:underline print:no-underline print:text-slate-900">{personal.email}</a>
+                                <CopyEmailButton email={personal.email} lang={lang} />
                             </div>
                             <div>
                                 📱 <a href="https://wa.me/5541999521315" className="text-cyan-800 dark:text-cyan-400 hover:underline print:no-underline print:text-slate-900">{personal.phone}</a>

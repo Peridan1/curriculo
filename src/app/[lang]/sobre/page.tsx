@@ -10,6 +10,10 @@ const dictionaries = {
     pt: () => import("../../../dictionaries/pt.json").then((module) => module.default),
 };
 
+export function generateStaticParams() {
+    return [{ lang: "pt" }, { lang: "en" }];
+}
+
 export async function generateMetadata({
     params,
 }: {
@@ -27,10 +31,18 @@ export async function generateMetadata({
     return {
         title: `${dict.aboutPage.title} | Daniel Satel Pereira`,
         description: dict.aboutPage.subtitle,
+        alternates: {
+            canonical: `/${lang}/sobre`,
+            languages: {
+                "pt-BR": "/pt/sobre",
+                "en-US": "/en/sobre",
+            },
+        },
         openGraph: {
             title: `${dict.aboutPage.title} | Daniel Satel Pereira`,
             description: dict.aboutPage.subtitle,
             type: "website",
+            images: ["/images/og-cover.png"],
         },
     };
 }
@@ -51,10 +63,10 @@ export default async function SobrePage({
 
     return (
         <main className="min-h-screen flex flex-col">
-            <Header dict={dict} />
-            <AboutView lang={lang} dict={dict} />
-            <Footer dict={dict} lang={lang} />
-            <CookieBanner dict={dict} lang={lang} />
+            <Header dict={{ header: dict.header }} />
+            <AboutView lang={lang} dict={{ aboutPage: dict.aboutPage, projectsData: dict.projectsData }} />
+            <Footer dict={{ footer: dict.footer, header: dict.header }} lang={lang} />
+            <CookieBanner dict={{ cookieBanner: dict.cookieBanner }} lang={lang} />
         </main>
     );
 }

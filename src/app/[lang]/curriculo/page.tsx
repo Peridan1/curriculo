@@ -12,6 +12,10 @@ const dictionaries = {
         import("../../../dictionaries/pt.json").then((module) => module.default),
 };
 
+export function generateStaticParams() {
+    return [{ lang: "pt" }, { lang: "en" }];
+}
+
 export async function generateMetadata({
     params,
 }: {
@@ -29,10 +33,18 @@ export async function generateMetadata({
     return {
         title: `${dict.curriculumPage.title} | Daniel Satel Pereira (Peridan)`,
         description: dict.curriculumPage.subtitle,
+        alternates: {
+            canonical: `/${lang}/curriculo`,
+            languages: {
+                "pt-BR": "/pt/curriculo",
+                "en-US": "/en/curriculo",
+            },
+        },
         openGraph: {
             title: `${dict.curriculumPage.title} | Daniel Satel Pereira`,
             description: dict.curriculumPage.subtitle,
             type: "profile",
+            images: ["/images/og-cover.png"],
         },
     };
 }
@@ -53,10 +65,19 @@ export default async function CurriculumPage({
 
     return (
         <main className="min-h-screen flex flex-col print:min-h-0 print:block">
-            <Header dict={dict} />
-            <CurriculumView dict={dict} lang={lang} />
-            <Footer dict={dict} lang={lang} />
-            <CookieBanner dict={dict} lang={lang} />
+            <Header dict={{ header: dict.header }} />
+            <CurriculumView
+                dict={{
+                    curriculumPage: dict.curriculumPage,
+                    hero: { personalInfo: dict.hero.personalInfo },
+                    skills: dict.skills,
+                    experience: dict.experience,
+                    education: dict.education,
+                }}
+                lang={lang}
+            />
+            <Footer dict={{ footer: dict.footer, header: dict.header }} lang={lang} />
+            <CookieBanner dict={{ cookieBanner: dict.cookieBanner }} lang={lang} />
         </main>
     );
 }

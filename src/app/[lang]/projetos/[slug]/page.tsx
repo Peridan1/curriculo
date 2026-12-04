@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "../../../../components/Header";
 import Footer from "../../../../components/Footer";
 import CookieBanner from "../../../../components/CookieBanner";
+import ProjectGallery from "../../../../components/ProjectGallery";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -43,6 +44,14 @@ const dictionaries = {
             (module) => module.default,
         ),
 };
+
+export async function generateStaticParams() {
+    const dict = await dictionaries.pt();
+    const slugs = Object.keys(dict.projectsData);
+    return ["pt", "en"].flatMap((lang) =>
+        slugs.map((slug) => ({ lang, slug })),
+    );
+}
 
 function getTechAnchor(tag: string): string | null {
     const t = tag.toLowerCase();
@@ -109,13 +118,29 @@ export async function generateMetadata({
         };
     }
 
+    const ogImage = projectData.image || "/images/og-cover.png";
+
     return {
         title: `${projectData.title} | Daniel Satel Pereira`,
         description: projectData.shortDescription || projectData.description,
+        alternates: {
+            canonical: `/${lang}/projetos/${slug}`,
+            languages: {
+                "pt-BR": `/pt/projetos/${slug}`,
+                "en-US": `/en/projetos/${slug}`,
+            },
+        },
         openGraph: {
             title: `${projectData.title} | Daniel Satel Pereira`,
             description: projectData.shortDescription || projectData.description,
             type: "article",
+            images: [ogImage],
+        },
+        twitter: {
+            card: "summary_large_image",
+            title: `${projectData.title} | Daniel Satel Pereira`,
+            description: projectData.shortDescription || projectData.description,
+            images: [ogImage],
         },
     };
 }
@@ -146,9 +171,27 @@ export default async function ProjectTemplate({
         inDevelopment: lang === "pt" ? "Em Evolução" : "In Progress",
     };
 
+    const creativeWorkJsonLd = {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        name: projectData.title,
+        description: projectData.shortDescription || projectData.description,
+        author: {
+            "@type": "Person",
+            name: "Daniel Satel Pereira",
+        },
+        keywords: projectData.tags?.join(", "),
+    };
+
     return (
         <main className="min-h-screen flex flex-col print:min-h-0 print:block">
-            <Header dict={dict} />
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify(creativeWorkJsonLd).replace(/</g, "\\u003c"),
+                }}
+            />
+            <Header dict={{ header: dict.header }} />
 
             {/* Esqueleto Dinâmico do Projeto */}
             <section className="grow pt-32 pb-24 px-6 max-w-240 mx-auto w-full print:pt-0 print:pb-0 print:px-0 print:max-w-none">
@@ -291,22 +334,11 @@ export default async function ProjectTemplate({
                         <h2 className="text-2xl font-black text-cyan-800 dark:text-cyan-400 mb-6">
                             {lang === "pt" ? "Galeria de Telas" : "Screen Gallery"}
                         </h2>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            {projectData.gallery.map((img, gIdx) => (
-                                <div
-                                    key={gIdx}
-                                    className="relative aspect-video rounded-2xl overflow-hidden border border-slate-200 dark:border-cyan-500/20 shadow-lg bg-slate-100 dark:bg-slate-900"
-                                >
-                                    <Image
-                                        src={img}
-                                        alt={`${projectData.title} - ${gIdx + 2}`}
-                                        fill
-                                        sizes="(max-width: 768px) 100vw, 50vw"
-                                        className="object-cover"
-                                    />
-                                </div>
-                            ))}
-                        </div>
+                        <ProjectGallery
+                            images={projectData.gallery}
+                            projectTitle={projectData.title}
+                            lang={lang}
+                        />
                     </div>
                 )}
 
@@ -378,8 +410,8 @@ export default async function ProjectTemplate({
                 </div>
             </section>
 
-            <Footer dict={dict} lang={lang} />
-            <CookieBanner dict={dict} lang={lang} />
+            <Footer dict={{ footer: dict.footer, header: dict.header }} lang={lang} />
+            <CookieBanner dict={{ cookieBanner: dict.cookieBanner }} lang={lang} />
         </main>
     );
 }
