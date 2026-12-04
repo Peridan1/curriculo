@@ -35,7 +35,7 @@
             "stackText": "Arquitetura: Clean Code, MVC, RESTful APIs, Server Components, SSR/SSG, WCAG AAA Acessibilidade e 60 FPS fluídos.",
             "projectsText": "Principais projetos em destaque:\n  1. Brisamar Pescados (Next.js 14, React 18, Supabase) - https://www.brisamarpescados.com.br\n  2. Controle de Frota & Worker Python (Laravel 12, Redis, Polars) - PMU\n  3. JF Informática e Games (Next.js 16, React 19, Tailwind v4) - https://jfinformaticaegames.com.br\n  4. Hub de ONGs (Bem-Digital) - Laravel, Blade, MySQL\n  5. Hotsite UniALFA v1.0 - PHP 8.2, Node.js/TS, Java Swing\nDigite 'curriculo' ou 'projects' para navegar.",
             "curriculoText": "Redirecionando para o Currículo Formal completo...",
-            "contactText": "📬 E-mail: danielsatelpereira@gmail.com\n📱 WhatsApp: (041) 9 9952-1315\n🐙 GitHub: github.com/DanielSatelPereira\n💼 LinkedIn: linkedin.com/in/daniel-satel-pereira",
+            "contactText": "📬 E-mail: danielsatelpereira@gmail.com\n📱 WhatsApp: (041) 9 9952-1315\n🐙 GitHub: github.com/Peridan1\n💼 LinkedIn: linkedin.com/in/daniel-satel-pereira",
             "unknownCommand": "Comando não reconhecido. Digite 'help' para ver os comandos ou 'curiosidades' para explorar.",
             "triviaMenu": "┌── [ 🌌 CURIOSIDADES & UNIVERSO PESSOAL DO PERIDAN ] ──┐\n│ Digite uma das opções abaixo para conhecer mais:      │\n│                                                       │\n│   • curiosidades tech     - História com computação   │\n│   • curiosidades musica   - Gêneros e sons favoritos  │\n│   • curiosidades filmes   - Sci-Fi e Cultura Pop      │\n│   • curiosidades games    - Jogos e RPGs preferidos   │\n│   • curiosidades playlist - Trilha sonora para codar  │\n└───────────────────────────────────────────────────────┘\n💡 Dica: Você também pode digitar diretamente 'musica', 'playlist', 'games', 'filmes' ou 'tech'!",
             "triviaTech": "💻 [Trivia Tech]: Desmontou o primeiro computador aos 12 anos; configurou os primeiros switches e roteadores Mikrotik RouterOS aos 19; apaixonado por entender como as coisas funcionam desde a física do cabo de rede até o pixel renderizado no navegador.",
@@ -291,6 +291,76 @@
         }
     },
     "projectsData": {
+        "fluxo-social": {
+            "featured": true,
+            "title": "Fluxo Social • Gestão Operacional de CRAS (TCC)",
+            "shortDescription": "Monolito modular para gestão socioassistencial (CRAS/SUAS) com Multi-Tenancy lógico, RBAC, LGPD, validação de documentos e 179 arquivos de teste.",
+            "tags": [
+                "Java 21",
+                "Spring Boot 3",
+                "React 19",
+                "PostgreSQL",
+                "LGPD"
+            ],
+            "image": "/images/projects/fluxo-social.webp",
+            "gallery": [
+                "/images/projects/fluxo-social-02-prontuario.webp",
+                "/images/projects/fluxo-social-03-login.webp"
+            ],
+            "period": "TCC UniALFA • Engenharia de Software & LGPD",
+            "description": "Plataforma socioassistencial desenvolvida como Trabalho de Conclusão de Curso (TCC) para substituir fichas físicas em unidades de CRAS (Centro de Referência de Assistência Social). Estrutura o atendimento familiar completo, evolução técnica, concessão de benefícios e emissão de relatórios oficiais RMA (MDS).",
+            "challengesTitle": "Multi-Tenancy, Conformidade LGPD e Segurança de Dados Sensíveis",
+            "challenges": "Arquitetura em monolito modular (Java 21 + Spring Boot 3.4 + Flyway com 14 migrações PostgreSQL 16) aplicando isolamento multi-tenant lógico por unidade (cras_id), RBAC granular por perfil e salvaguardas rigorosas de LGPD: mascaramento nativo de CPF/NIS, rate limit para revelação auditada em log, validação de uploads por magic bytes (Apache Tika) e validação pública de documentos emitidos.",
+            "liveUrl": null,
+            "repoUrl": "https://github.com/Pestanadev/fluxo-social",
+            "isInternal": false,
+            "inDevelopment": false,
+            "backButton": "Voltar para o Início",
+            "impact": "Substituição integral de prontuários em papel por linha do tempo unificada com sigilo profissional SUAS, geração automatizada de relatórios RMA em PDF/XLSX e cobertura ampla com 179 arquivos de teste (61 Java + 118 Vitest) além de 15 ADRs e OpenAPI.",
+            "lessons": "Modelagem de domínio socioassistencial com rastreabilidade completa, equilíbrio entre segurança LGPD e usabilidade no atendimento de balcão, e disciplina de testes automatizados entre backend Spring e frontend React 19.",
+            "stackDetail": [
+                "Java 21 & Spring Boot 3.4 (Monolito Modular)",
+                "PostgreSQL 16 + Flyway (14 migrações)",
+                "React 19, TypeScript, Vite & Tailwind CSS",
+                "Apache Tika, OpenPDF, Apache POI & OpenAPI",
+                "179 arquivos de teste (JUnit / MockMvc + Vitest) & Storybook"
+            ]
+        },
+        "conselhos-municipais": {
+            "featured": true,
+            "title": "Conselhos Municipais • Portal Público & Backoffice Financeiro",
+            "shortDescription": "Modernização de ecossistema público (Portal Institucional + Admin Financeiro) em PHP 8.2, Slim 3, Doctrine ORM, PostgreSQL 16 e integração SOAP/SIBAR com a Caixa.",
+            "tags": [
+                "PHP 8.2",
+                "Slim 3",
+                "Doctrine ORM",
+                "PostgreSQL",
+                "SOAP / SIBAR"
+            ],
+            "image": "/images/projects/conselhos-municipais.webp",
+            "gallery": [
+                "/images/projects/conselhos-municipais-02-portal.webp",
+                "/images/projects/conselhos-municipais-03-boleto.webp"
+            ],
+            "period": "Setor Público – Prefeitura Municipal de Umuarama",
+            "description": "Ecossistema composto pelo portal público dos Conselhos Municipais (CMDCA e CMDI) e pelo painel administrativo e financeiro compartilhando base PostgreSQL 16. Permite gestão de editais, notícias, entidades sociais, projetos aprovados e destinação de doações com emissão e conciliação de boletos.",
+            "challengesTitle": "Modernização de Legado e Integração Bancária SOAP/XSD (SIBAR)",
+            "challenges": "Migração estrutural de sistema legado em PHP 7.1 para PHP 8.2 FPM com Nginx SSL e Docker. Adequação estrita ao schema SOAP/XSD da Caixa Econômica Federal (SIBAR) para registro de boletos, proxy seguro com visualização de boleto PDF inline, conciliação automática via Cron, barra de acessibilidade (VLibras, alto contraste e fonte) e suíte automatizada em PHPUnit.",
+            "liveUrl": null,
+            "repoUrl": null,
+            "isInternal": true,
+            "inDevelopment": false,
+            "backButton": "Voltar para o Início",
+            "impact": "Continuidade segura e rastreável das campanhas municipais de destinação de imposto (Fica Leão), redução de falhas operacionais na emissão/baixa de boletos e ganho de acessibilidade para cidadãos e entidades.",
+            "lessons": "Estratégias seguras de modernização incremental de código legado em produção, validação rigorosa de contratos XML/SOAP bancários e isolamento entre portal público e backoffice financeiro.",
+            "stackDetail": [
+                "PHP 8.2 FPM, Slim Framework 3.12 & Twig 3",
+                "Doctrine ORM 2.14 & PostgreSQL 16",
+                "Integração SOAP/XSD Caixa (SIBAR) & mPDF",
+                "Firebase JWT, Cron de Conciliação & 28 arquivos PHPUnit",
+                "Acessibilidade (VLibras, Alto Contraste) & Nginx SSL"
+            ]
+        },
         "brisamar-pescados": {
             "featured": true,
             "title": "Brisamar Pescados • Catálogo & E-commerce",
@@ -302,7 +372,11 @@
                 "Tailwind CSS v3",
                 "Supabase"
             ],
-            "image": "/images/projects/brisamar-pescados.jpg",
+            "image": "/images/projects/brisamar-pescados.webp",
+            "gallery": [
+                "/images/projects/brisamar-pescados-02-catalogo.webp",
+                "/images/projects/brisamar-pescados-03-salmao.webp"
+            ],
             "period": "Produção Comercial • CEASA Foz do Iguaçu",
             "description": "A Brisamar Pescados é uma empresa tradicional com mais de 30 anos no mercado de peixes e frutos do mar no Box 130 do CEASA de Foz do Iguaçu. Desenvolvi uma plataforma web moderna, rápida e totalmente responsiva que atende tanto o público de atacado (restaurantes e peixarias) quanto o consumidor final de varejo.",
             "challengesTitle": "Arquitetura Next.js, SEO e Conversão Direta",
@@ -324,8 +398,8 @@
         },
         "fleet-manager": {
             "featured": true,
-            "title": "Sistema de Controle de Frota & Análise de Dados Python",
-            "shortDescription": "Sistema corporativo conteinerizado (Laravel 12 + Redis + Worker Python/Polars) para gestão de pátio, frotas, auditoria e telemetria GPS na Prefeitura de Umuarama.",
+            "title": "Sistema de Controle de Frota & Worker Python/Redis",
+            "shortDescription": "Sistema corporativo conteinerizado em Laravel 12, MySQL 8, Redis e Worker Python (Polars/PyArrow) para gestão de pátio, auditoria, telemetria GPS e relatórios públicos na Prefeitura de Umuarama.",
             "tags": [
                 "Laravel 12",
                 "Redis",
@@ -333,24 +407,28 @@
                 "MySQL 8",
                 "Docker / Sail"
             ],
-            "image": "/images/projects/fleet-manager.jpg",
+            "image": "/images/projects/fleet-manager.webp",
+            "gallery": [
+                "/images/projects/fleet-manager-02-claro.webp",
+                "/images/projects/fleet-manager-03-movimentacoes.webp"
+            ],
             "period": "Setor Público – Prefeitura Municipal de Umuarama",
-            "description": "Sistema interno robusto (v1.7.0) desenvolvido para gerenciar entradas e saídas de veículos, frotas, motoristas, auditoria e controle de combustível na Prefeitura de Umuarama. A aplicação evoluiu para uma arquitetura orientada a eventos com Redis, Kill Switch dinâmico de módulos e pipeline assíncrono de telemetria GPS.",
-            "challengesTitle": "Arquitetura Orientada a Eventos (Laravel 12 + Redis + Python/Polars)",
-            "challenges": "Desenvolvimento de um worker Python assíncrono consumindo fila Redis FIFO (Polars, PyArrow e XlsxWriter) para processar relatórios de abastecimento, hodômetro e telemetria Inviocar sem travar a aplicação web. Inclui central de módulos com Kill Switch em runtime, Sanctum, Spatie Activitylog com visão JSON, DomPDF, manuais MkDocs por perfil e 34 suítes PHPUnit + pytest.",
+            "description": "Sistema interno robusto (v1.7.0) desenvolvido para gerenciar entradas e saídas de veículos, frotas, motoristas, auditoria e controle de combustível na Prefeitura de Umuarama. Evoluiu para uma arquitetura orientada a eventos com fila Redis FIFO, worker dedicado em Python 3.12 e controle granular de módulos em tempo de execução.",
+            "challengesTitle": "Arquitetura Laravel + Redis + Worker Python e Kill Switch em Runtime",
+            "challenges": "Processamento assíncrono de relatórios gerenciais e telemetria Inviocar via fila Redis consumida por Worker Python (Polars, PyArrow e XlsxWriter), garantindo alta vazão sem travar requisições web. Implementação de Kill Switch dinâmico de módulos via cache/middleware, trava de retorno, autenticação Sanctum, auditoria técnica com toggle JSON (Spatie Activitylog), DomPDF, manuais MkDocs por perfil e 34 suítes PHPUnit + pytest.",
             "liveUrl": null,
             "repoUrl": null,
             "isInternal": true,
             "inDevelopment": false,
             "backButton": "Voltar para o Início",
-            "impact": "Automatização completa da consolidação de relatórios de abastecimento e telemetria GPS, com auditoria rastreável e operação contínua apoiada por testes automatizados PHPUnit e pytest.",
-            "lessons": "Desacoplar cargas pesadas de ETL para um worker Python (Polars) via Redis e manter documentação viva por perfil (vigia, admin e técnica) garante escalabilidade e segurança operacional.",
+            "impact": "Automatização de relatórios pesados de frota e telemetria sem gargalos no PHP, rastreabilidade completa de alterações em auditoria JSON e operação contínua apoiada por testes PHPUnit e pytest.",
+            "lessons": "Desacoplamento de processamento analítico pesado via Redis + Python Polars e uso de feature flags/Kill Switch em runtime para governança segura de módulos em ambiente corporativo.",
             "stackDetail": [
-                "Laravel 12 + PHP 8.3 (Docker/Sail)",
-                "Worker Python 3.12 (Polars, PyArrow, XlsxWriter)",
-                "Redis (Fila Assíncrona & Cache de Módulos)",
-                "MySQL 8, Sanctum, Spatie Activitylog & DomPDF",
-                "Testes Automatizados (PHPUnit & pytest)"
+                "Laravel 12 + PHP 8.3 (Docker/Sail), Sanctum & Spatie Activitylog",
+                "Redis (Fila FIFO & Cache) & Worker Python 3.12 (Polars, PyArrow, XlsxWriter)",
+                "MySQL 8 Relacional & DomPDF",
+                "Alpine.js 3, Tailwind CSS & Chart.js 4",
+                "Testes Automatizados (34 suítes PHPUnit & pytest)"
             ]
         },
         "jf-informatica": {
@@ -364,7 +442,11 @@
                 "Tailwind CSS v4",
                 "SEO"
             ],
-            "image": "/images/projects/jf-informatica.jpg",
+            "image": "/images/projects/jf-informatica.webp",
+            "gallery": [
+                "/images/projects/jf-informatica-02-servicos.webp",
+                "/images/projects/jf-informatica-03-contato.webp"
+            ],
             "period": "Produção Comercial • Umuarama/PR",
             "description": "Plataforma digital desenvolvida para uma empresa especializada em assistência técnica e manutenção de computadores, notebooks, impressoras e consoles de videogame. O objetivo foi criar uma presença digital marcante, ágil e com alto índice de conversão de clientes locais.",
             "challengesTitle": "Experiência do Usuário (UI/UX) e Funil de Atendimento",
@@ -395,7 +477,7 @@
                 "Tailwind CSS",
                 "MySQL"
             ],
-            "image": "/images/projects/bem-digital.jpg",
+            "image": "/images/projects/bem-digital.webp",
             "period": "Projeto Acadêmico & Social",
             "description": "O Bem-Digital é um sistema modular e completo desenvolvido em Laravel (Blade/Alpine.js/Tailwind) e MySQL para gestão de campanhas de doação, controle de estoque e doadores. Permite que instituições sem fins lucrativos gerenciem doações em tempo real com transparência e segurança.",
             "challengesTitle": "Arquitetura e Desafios de Engenharia",
@@ -426,7 +508,11 @@
                 "REST API",
                 "Hackathon"
             ],
-            "image": "/images/projects/bolao-copa.jpg",
+            "image": "/images/projects/bolao-copa.webp",
+            "gallery": [
+                "/images/projects/bolao-copa-02-partidas.webp",
+                "/images/projects/bolao-copa-03-ranking.webp"
+            ],
             "period": "Hackathon Acadêmico – UniALFA",
             "description": "Solução multi-plataforma criada em maratona de programação (Hackathon) para gerenciamento de bolões e palpites esportivos da Copa do Mundo. Conecta aplicativo mobile em React Native/Expo, painel administrativo SSR em Thymeleaf e backend RESTful em Java Spring Boot com MySQL 8.",
             "challengesTitle": "Ecossistema 3-em-1: Mobile Expo, Painel Thymeleaf e Spring Boot",
@@ -457,7 +543,7 @@
                 "MySQL 8",
                 "Docker"
             ],
-            "image": "/images/projects/hotsite-unialfa.jpg",
+            "image": "/images/projects/hotsite-unialfa.webp",
             "period": "Projeto Acadêmico v1.0.0 • UniALFA",
             "description": "Plataforma consolidada (v1.0.0) para divulgação de eventos acadêmicos, inscrições de alunos e emissão de certificados digitais na UniALFA. O sistema integra três frentes tecnológicas distintas sobre um banco MySQL 8 único e orquestrado via Docker Compose.",
             "challengesTitle": "Orquestração Poliglota (PHP + Node/TS + Java Swing) em Docker",
@@ -487,7 +573,7 @@
                 "MySQL",
                 "Gráficos Interativos"
             ],
-            "image": "/images/projects/investment-manager.jpg",
+            "image": "/images/projects/investment-manager.webp",
             "period": "Projeto Acadêmico & Prático",
             "description": "Aplicação desenvolvida em PHP Orientado a Objetos e refatorada para uma arquitetura MVC artesanal (Router customizado, BaseModel e PDO Singleton). Permite registrar compras de ações, acompanhar dividendos, calcular preço médio e visualizar gráficos interativos.",
             "challengesTitle": "Refatoração de Legado para MVC Próprio e Segurança",
@@ -517,7 +603,11 @@
                 "Bootstrap 5",
                 "Docker"
             ],
-            "image": "/images/projects/chopits.jpg",
+            "image": "/images/projects/chopits.webp",
+            "gallery": [
+                "/images/projects/chopits-02-catalogo.webp",
+                "/images/projects/chopits-03-detalhe.webp"
+            ],
             "period": "Projeto Acadêmico – React 19 & Vite 7",
             "description": "Aplicação SPA robusta construída em React 19, TypeScript e Vite 7 para simular uma loja virtual completa com ofertas relâmpago, cupons, wishlist, carrinho em tempo real e painel administrativo completo com KPIs e gestão de banners.",
             "challengesTitle": "SPA Resiliente, Painel Admin Avançado e Proxy Nginx",
@@ -547,7 +637,11 @@
                 "Bootstrap",
                 "FontAwesome"
             ],
-            "image": "/images/projects/e-script-website.jpg",
+            "image": "/images/projects/e-script-website.webp",
+            "gallery": [
+                "/images/projects/e-script-website-02-produto.webp",
+                "/images/projects/e-script-website-03-equipe.webp"
+            ],
             "period": "Projeto Acadêmico • GitHub",
             "description": "Landing page institucional responsiva criada para a E-script como projeto acadêmico de front-end, com foco em organização visual, seções de apresentação e navegação fluida.",
             "challengesTitle": "Responsividade com Bootstrap e Semântica Web",
@@ -575,7 +669,7 @@
                 "Flexbox",
                 "FontAwesome"
             ],
-            "image": "/images/projects/alfaplus.jpg",
+            "image": "/images/projects/alfaplus.webp",
             "period": "Projeto Acadêmico – UniALFA",
             "description": "Projeto de interface para plataforma de streaming desenvolvido no 1º período de Sistemas para Internet na UniALFA, utilizando HTML5 e CSS3 puro para construir vitrine de catálogo, cards e navegação responsiva.",
             "challengesTitle": "Layout com Flexbox, Tipografia e Responsividade",
@@ -603,7 +697,10 @@
                 "Design Responsivo",
                 "UI/UX"
             ],
-            "image": "/images/projects/site-vitrine.jpg",
+            "image": "/images/projects/site-vitrine.webp",
+            "gallery": [
+                "/images/projects/site-vitrine-02-sobre.webp"
+            ],
             "period": "Projeto Aberto • GitHub",
             "description": "Landing page institucional com layout responsivo, tipografia limpa e hierarquia visual projetada para exibição de serviços e produtos.",
             "challengesTitle": "Estilização Nativa e Alta Performance",

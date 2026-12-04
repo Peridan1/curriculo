@@ -3,7 +3,6 @@ AAu
 aba
 Abaixo
 abaixo
-abastecimento
 aberto
 Aberto
 abordadas
@@ -47,6 +46,7 @@ acceptLanguage
 access
 Access
 Accessibility
+accessibility
 accessible
 aceitar
 aceitos
@@ -123,6 +123,7 @@ adding
 address
 adduser
 addWords
+Adequação
 adequada
 adequadamente
 adequado
@@ -146,9 +147,10 @@ Adivinhando
 adivinhar
 adivinhe
 adjustments
-admin
 Admin
+admin
 administrativa
+administrative
 administrativo
 Administrativo
 administrativos
@@ -160,6 +162,7 @@ adota
 adotadas
 adote
 Adote
+ADRs
 advanced
 Advanced
 advanceTimersByTime
@@ -271,12 +274,15 @@ America
 amigáveis
 amigo
 amount
+ampla
 análise
 Análise
 Analise
 analise
-Analysis
+analítico
 analysis
+Analysis
+analytical
 Analytics
 analytics
 analyze
@@ -336,6 +342,7 @@ Aplicações
 aplicadas
 Aplicadas
 aplicados
+aplicando
 Aplicando
 aplicar
 Aplicar
@@ -370,6 +377,7 @@ Appreciates
 Approach
 approach
 approaches
+approvals
 approved
 appuser
 Aprecia
@@ -388,6 +396,7 @@ aprofundados
 aprofundei
 apropriada
 apropriadas
+aprovados
 aproveitamento
 aqui
 Aqui
@@ -449,6 +458,8 @@ Assíncrona
 assíncrona
 assíncronas
 assíncrono
+assistance
+Assistance
 Assistant
 assistant
 Assistência
@@ -463,8 +474,7 @@ assumiu
 assumptions
 astley
 async
-Async
-asynchronous
+Asynchronous
 atacado
 atalhos
 Atalhos
@@ -510,7 +520,9 @@ Atue
 atuei
 atuo
 audit
-auditing
+auditability
+auditada
+audited
 auditoria
 Aulas
 aumentada
@@ -536,6 +548,7 @@ autoComplete
 automação
 Automação
 automações
+automated
 Automated
 automatic
 automática
@@ -587,8 +600,8 @@ backends
 background
 Background
 backHome
-backoffice
 Backoffice
+backoffice
 backup
 backward
 badge
@@ -596,14 +609,20 @@ Badge
 badgeBg
 badges
 Badges
+baixa
 balanceado
 balanceamento
 Balanced
 balancing
+balcão
 balfa
+Bancária
+bancários
 banco
 Bancos
 bancos
+bank
+Banking
 banner
 banners
 barra
@@ -645,7 +664,9 @@ believe
 below
 bem
 Bem
+benefícios
 benéfico
+benefit
 bento
 Bento
 BentoGrid
@@ -656,6 +677,7 @@ biblioteca
 Bibliotecas
 bibliotecas
 bilíngue
+billing
 bin
 Binário
 binários
@@ -690,6 +712,8 @@ bolao
 Bolao
 Bolão
 bold
+boleto
+boletos
 bolões
 Books
 booksAndMovies
@@ -774,6 +798,8 @@ But
 but
 button
 Button
+byte
+bytes
 cabeçalho
 Cabeçalho
 Cabeçalhos
@@ -796,6 +822,7 @@ cafe
 café
 cafeina
 caia
+Caixa
 calc
 calcular
 cálculo
@@ -823,6 +850,7 @@ Capabilities
 capabilities
 Capacidades
 capacidades
+Capstone
 captação
 Captura
 captura
@@ -839,7 +867,6 @@ career
 Career
 carefully
 carga
-cargas
 cargo
 Cargo
 carregamento
@@ -865,6 +892,7 @@ Catalog
 catalog
 cataloga
 Catálogo
+catalogo
 catálogo
 catch
 catches
@@ -892,14 +920,15 @@ CEASA
 cedo
 Cenário
 center
+Centers
 Central
-central
 Centralização
 centralizado
 centralizados
 centralizar
 Centralization
 Centralized
+Centro
 certificações
 certificados
 certificate
@@ -965,6 +994,7 @@ chronological
 chunks
 Ciano
 ciclos
+cidadãos
 Científica
 científico
 Cima
@@ -973,6 +1003,7 @@ cinema
 circle
 Circuit
 cita
+citizens
 city
 claim
 clamp
@@ -1032,6 +1063,8 @@ cloud
 Club
 cmd
 CMD
+CMDCA
+CMDI
 cobertura
 Cobertura
 codar
@@ -1146,6 +1179,7 @@ complexa
 complexas
 complexidade
 complexo
+Compliance
 compliance
 Component
 component
@@ -1161,11 +1195,13 @@ Compose
 compose
 Composer
 compositor
+composto
 compra
 compras
 compreende
 Compreensão
 comprehensive
+comprising
 Compromise
 comprova
 computação
@@ -1185,6 +1221,9 @@ concatene
 conceitos
 concentração
 concerns
+concessão
+conciliação
+Conciliação
 concise
 Concise
 Conciso
@@ -1192,6 +1231,7 @@ Concluído
 concluído
 concluir
 concluiu
+Conclusão
 conclusão
 Concrete
 concrete
@@ -1236,6 +1276,7 @@ Confirme
 conflito
 conforme
 conformidade
+Conformidade
 confortável
 confusion
 conhecer
@@ -1250,6 +1291,7 @@ Connects
 conquistas
 consegue
 Conselhos
+conselhos
 consent
 consentimento
 Considerações
@@ -1265,13 +1307,11 @@ consistently
 Consolas
 console
 consoles
-consolidação
 Consolidação
 consolidada
 consolidados
 Consolidar
 Consolidated
-consolidation
 consome
 const
 construção
@@ -1284,9 +1324,9 @@ Consultas
 Consulte
 consulte
 Consuma
+consumed
+consumida
 consumidor
-consumindo
-consuming
 conta
 contact
 Contact
@@ -1333,7 +1373,9 @@ continuar
 continuation
 continue
 Continue
+Continuidade
 continuing
+continuity
 contínuo
 Continuous
 continuous
@@ -1343,8 +1385,11 @@ contornar
 contornaram
 contornos
 contra
+contract
 contracts
 contrário
+contrast
+Contrast
 contrastante
 Contraste
 contraste
@@ -1448,11 +1493,14 @@ coupons
 courses
 cover
 coverage
+CPF
 CPU
 cpus
 craft
 crafted
 crafting
+CRAS
+cras
 create
 created
 Created
@@ -1489,6 +1537,7 @@ CRITICAL
 critical
 CRÍTICO
 Crítico
+Cron
 Cronológica
 cronológica
 cronologicamente
@@ -1540,6 +1589,7 @@ CurriculumPage
 CurriculumView
 CurriculumViewProps
 Cursando
+Curso
 cursor
 cursos
 curta
@@ -1568,8 +1618,8 @@ daily
 Dalfito
 Daniel
 daniel
-DanielSatelPereira
 danielsatelpereira
+DanielSatelPereira
 daquela
 dark
 Dark
@@ -1611,7 +1661,9 @@ decoupling
 Decoupling
 decrescente
 dedicada
+dedicado
 dedicated
+deductible
 Deep
 deep
 deepened
@@ -1680,7 +1732,7 @@ derivados
 Derive
 Desabilita
 desacoplamento
-Desacoplar
+Desacoplamento
 Desafios
 desafios
 desaparece
@@ -1724,6 +1776,7 @@ desert
 Design
 design
 designed
+desk
 desktop
 Desktop
 desligue
@@ -1742,6 +1795,7 @@ Destaque
 Destaques
 deste
 destina
+destinação
 destrutivas
 detail
 Detailed
@@ -1753,6 +1807,7 @@ Detalhado
 Detalhamento
 detalhamento
 detalhando
+detalhe
 Detalhes
 detalhes
 detecção
@@ -1814,6 +1869,7 @@ diferentes
 Diferentes
 diff
 different
+diffs
 dificuldade
 Diga
 digit
@@ -1864,6 +1920,8 @@ disallow
 Disassembled
 disassembling
 disc
+disciplina
+disciplined
 discount
 discovered
 discovery
@@ -1875,7 +1933,7 @@ Discuta
 disk
 dispara
 Disparo
-dispatches
+dispatch
 display
 displays
 disponibilizado
@@ -1912,8 +1970,11 @@ dockerfile
 dockerignore
 dockerizar
 dockerize
+Dockerized
 dockerizo
 docs
+doctrine
+Doctrine
 document
 Document
 Documentação
@@ -1926,12 +1987,15 @@ Documente
 documente
 Documento
 documento
+documentos
+documents
 does
 doesn
 Doesn
 dogmatic
 dois
 dom
+Domain
 dominante
 Domínio
 domínio
@@ -1954,7 +2018,6 @@ Douglas
 down
 downtime
 driven
-Driven
 Driver
 driver
 drivers
@@ -1990,6 +2053,7 @@ easterEggStarWars
 easterEggVim
 easy
 echo
+Econômica
 economizam
 ecossistema
 Ecossistema
@@ -1999,6 +2063,7 @@ ECS
 edge
 edição
 edições
+editais
 editor
 Educacional
 education
@@ -2045,6 +2110,7 @@ emergências
 Emergency
 emissão
 emite
+emitidos
 empaz
 emphasis
 empresa
@@ -2084,7 +2150,6 @@ Engenheiro
 Engineer
 engineer
 engineered
-Engineered
 Engineering
 engineering
 engineers
@@ -2098,7 +2163,6 @@ enPath
 enquanto
 Enriquecidas
 Ensino
-ensures
 ensuring
 então
 Entenda
@@ -2114,6 +2178,7 @@ enterprise
 entidades
 Entire
 entirely
+entities
 Entrada
 entrada
 entradas
@@ -2143,6 +2208,7 @@ envLocalPath
 envolvendo
 envPath
 ePassed
+equilíbrio
 equipamentos
 equipe
 err
@@ -2259,15 +2325,15 @@ estoque
 estou
 Estrangeiro
 estratégia
-estratégias
 Estratégias
+estratégias
 estratégica
 estrita
 Estrita
 estritamente
 Estrito
-estrutura
 Estrutura
+estrutura
 estruturação
 Estruturação
 estruturada
@@ -2290,10 +2356,8 @@ eval
 even
 evenodd
 event
-Event
 evento
 eventos
-Eventos
 events
 eventType
 ever
@@ -2313,8 +2377,9 @@ Evite
 Evolução
 evolução
 evoluí
-evoluiu
+Evoluiu
 Evolution
+Evolved
 evolved
 exact
 exactly
@@ -2338,8 +2403,8 @@ Exec
 exec
 execFileAsync
 execSync
-Execução
 execução
+Execução
 execuções
 executa
 executá
@@ -2389,7 +2454,6 @@ expanded
 expect
 Expected
 expecting
-expenditure
 experience
 Experience
 experienced
@@ -2442,6 +2506,7 @@ extends
 Extensão
 extensão
 Extension
+extensive
 external
 ExternalLinkIcon
 externas
@@ -2489,6 +2554,7 @@ false
 Falta
 faltam
 faltarem
+familiar
 family
 fan
 Far
@@ -2522,6 +2588,7 @@ February
 fecha
 Fecha
 Fechar
+Federal
 feDropShadow
 feedback
 feel
@@ -2536,8 +2603,10 @@ Fevereiro
 ffffff
 FFyORv
 fica
+Fica
 ficar
 Ficção
+fichas
 fidelidade
 FIFO
 fila
@@ -2565,17 +2634,22 @@ final
 Final
 finalidade
 financeiras
+Financeiro
+financeiro
+Financial
 financial
 find
 Find
 Fingerprinting
 finja
 fins
+Firebase
 fireEvent
 Firewall
 First
 first
 física
+físicas
 fit
 fix
 Fix
@@ -2589,12 +2663,12 @@ fixing
 fixos
 Fiz
 flag
+flags
 Flags
 flaky
 flash
 fleet
 Fleet
-fleets
 flex
 Flexbox
 flexibilidade
@@ -2615,6 +2689,7 @@ Flutuantes
 fluxo
 Fluxo
 fluxos
+Flyway
 focada
 focado
 focados
@@ -2709,6 +2784,7 @@ FOUND
 foundation
 four
 Foz
+FPM
 FPS
 FQX
 fracassada
@@ -2803,13 +2879,17 @@ futuristic
 futuro
 Galáxias
 Galaxy
+galeria
 Galeria
+gallery
 Gallery
+galleryImg
 game
 gameplay
 Games
 games
 gaming
+ganho
 gap
 Garanta
 garanta
@@ -2817,6 +2897,7 @@ garante
 garantindo
 Garantir
 garantir
+gargalos
 gates
 gatilho
 Gatilho
@@ -2852,8 +2933,8 @@ Gerenciamento
 gerenciamento
 gerenciar
 gerenciem
-gestão
 Gestão
+gestão
 gestor
 GET
 get
@@ -2877,6 +2958,7 @@ getTechAnchor
 getter
 GID
 gid
+gIdx
 Girl
 Git
 git
@@ -2917,6 +2999,8 @@ gostei
 Gosto
 Got
 got
+governança
+governance
 GPS
 GPU
 gradDark
@@ -2932,6 +3016,7 @@ Gráficos
 gráficos
 grande
 grandes
+granular
 Gratidão
 Gratitude
 gravável
@@ -3042,7 +3127,6 @@ history
 Hitchhiker
 hobbies
 Hobbies
-hodômetro
 hoje
 Hoje
 hole
@@ -3180,6 +3264,7 @@ Implementation
 implementation
 Implemente
 Implemented
+implementing
 import
 importa
 Importadora
@@ -3187,12 +3272,14 @@ important
 IMPORTANT
 importantes
 impossível
+imposto
 Imppar
 impressão
 Impressão
 impressoras
 imprimir
 Imprimir
+improved
 improvements
 inadequada
 incentivo
@@ -3203,11 +3290,9 @@ inclua
 include
 Included
 includes
-Includes
 includeSubDomains
 incluem
 inclui
-Inclui
 incluindo
 incluir
 inclusive
@@ -3309,7 +3394,6 @@ Insight
 insights
 Insist
 insistindo
-inspector
 instalação
 Instalação
 instalado
@@ -3322,8 +3406,8 @@ instantâneo
 instáveis
 instinto
 institucionais
-institucional
 Institucional
+institucional
 instituição
 instituições
 institution
@@ -3343,12 +3427,14 @@ integrada
 integradas
 integrado
 integrados
+integral
 integralmente
 integrando
 integrated
 Integrates
 integrating
 integration
+Integration
 integrations
 Integridade
 integridade
@@ -3461,11 +3547,13 @@ isolados
 isolamento
 isolar
 isolatedModules
+isolation
 isready
 isso
 Isso
 issuance
 issue
+issued
 issues
 italic
 item
@@ -3499,7 +3587,6 @@ jornada
 Jornada
 journey
 Journey
-jpg
 JSDoc
 jsdoc
 jsdom
@@ -3511,6 +3598,7 @@ jsx
 Júnior
 Junior
 junior
+JUnit
 juntos
 Just
 just
@@ -3544,8 +3632,8 @@ Knight
 knowledge
 knows
 KPIs
-Kubernetes
 kubernetes
+Kubernetes
 label
 laboratório
 laboratórios
@@ -3593,6 +3681,7 @@ ldquo
 lead
 leading
 League
+Leão
 learn
 Learned
 learned
@@ -3602,11 +3691,11 @@ least
 leave
 leem
 left
-legacy
 Legacy
+legacy
 legada
-legado
 Legado
+legado
 Legends
 Legibilidade
 legibilidade
@@ -3653,9 +3742,11 @@ Light
 Lighthouse
 lightweight
 like
+limit
 Limitações
 limitada
 limite
+limited
 limites
 Limites
 limits
@@ -3707,7 +3798,6 @@ live
 Live
 liveInfo
 liveUrl
-living
 Livros
 llms
 LLMs
@@ -3742,9 +3832,10 @@ logic
 Logic
 lógica
 Lógica
+logical
 logicamente
+lógico
 login
-logistics
 logo
 Logo
 Logotipo
@@ -3775,6 +3866,7 @@ luminosa
 Luzes
 machine
 made
+magic
 mail
 Mail
 MailIcon
@@ -3799,6 +3891,7 @@ Management
 management
 manager
 Manager
+Manages
 managing
 mandate
 mandates
@@ -3852,6 +3945,8 @@ markup
 mas
 Mas
 mascaram
+mascaramento
+masking
 massa
 massiva
 Master
@@ -3883,6 +3978,7 @@ maximize
 máximo
 Maximum
 Maybe
+MDS
 mechanics
 media
 Media
@@ -3950,11 +4046,13 @@ middleware
 Middleware
 Midnight
 Migração
+migrações
 migrado
 migrated
 Migrating
 Migration
 Migrations
+migrations
 migrei
 Mikrotik
 mikrotik
@@ -3989,6 +4087,7 @@ Mobile
 mobileNav
 mochileiro
 Mochileiro
+MockMvc
 mocks
 Mocks
 modal
@@ -4004,6 +4103,9 @@ moderna
 modernas
 Modernas
 Modernização
+modernização
+Modernization
+modernization
 Modernizing
 moderno
 modernos
@@ -4014,10 +4116,10 @@ MODO
 Modo
 modo
 modos
+Modular
 modular
 modulares
 module
-Module
 moduleResolution
 modules
 módulo
@@ -4033,6 +4135,10 @@ Monitoramento
 monitoring
 mono
 Monograma
+monolith
+Monolith
+Monolito
+monolito
 monospace
 Monta
 Montagem
@@ -4060,10 +4166,12 @@ move
 móveis
 movies
 Movies
+movimentacoes
 movimento
 Movimento
 moving
 MozAppearance
+mPDF
 mskadu
 msOverflowStyle
 mts
@@ -4088,6 +4196,7 @@ Múltiplos
 mundo
 Mundo
 Municipais
+municipais
 Municipal
 municipal
 Municipality
@@ -4177,6 +4286,7 @@ new
 newEntries
 newLang
 newLink
+news
 next
 NEXT
 Next
@@ -4201,6 +4311,7 @@ Nickname
 nickname
 nIdade
 Nightcall
+NIS
 nítida
 Nítido
 níveis
@@ -4228,6 +4339,7 @@ nomeados
 Nomeie
 nomenclatura
 nomes
+Non
 non
 none
 noopener
@@ -4250,9 +4362,12 @@ notanumber
 notas
 Note
 notebooks
+notes
 notFound
 nothing
 Notice
+notices
+notícias
 Nov
 nova
 NOVA
@@ -4267,6 +4382,7 @@ novos
 Novos
 now
 NOW
+nowrap
 nPassed
 nPerfil
 NPM
@@ -4286,6 +4402,7 @@ number
 Number
 número
 números
+nums
 nunca
 NUNCA
 Nunca
@@ -4326,15 +4443,16 @@ October
 Oculta
 Ocupa
 odd
-odometer
 ofereça
 ofereço
 ofertas
 off
 Official
+official
 Offline
 offlineGames
 offset
+oficiais
 Oficial
 Olá
 old
@@ -4364,16 +4482,17 @@ opcional
 opções
 Open
 open
+OpenAPI
 opencode
 openedMenuPathname
 openGraph
 OpenGraph
+OpenPDF
 OpenPyXL
 opera
 operação
 operacionais
 Operacional
-operacional
 operações
 operates
 operating
@@ -4387,6 +4506,7 @@ Optimization
 optimization
 option
 Option
+optional
 options
 Options
 orange
@@ -4405,7 +4525,6 @@ org
 organic
 orgânico
 organização
-Organizações
 organizada
 organizations
 Ori
@@ -4452,6 +4571,7 @@ OUTPUT
 outras
 outro
 outros
+outside
 Outubro
 ouvido
 ouvintes
@@ -4501,8 +4621,9 @@ panel
 Panel
 PANIC
 PÂNICO
-Papel
 papel
+Papel
+paper
 para
 Para
 paradigms
@@ -4538,6 +4659,7 @@ parte
 participation
 Particular
 particulares
+partidas
 partir
 parts
 party
@@ -4606,6 +4728,7 @@ pending
 pensando
 Pense
 pequenas
+per
 Pereira
 pereira
 perf
@@ -4654,6 +4777,8 @@ Personalized
 PersonIcon
 pertença
 pesadas
+pesado
+pesados
 Pescados
 pescados
 peso
@@ -4663,6 +4788,7 @@ Pessoais
 Pessoal
 PESSOAL
 pessoal
+Pestanadev
 phase
 Phase
 phases
@@ -4680,7 +4806,6 @@ pings
 Pink
 Pioneering
 pioneira
-pipeline
 pipelines
 pivot
 pixel
@@ -4698,8 +4823,8 @@ Planning
 plano
 Plano
 plans
-plataforma
 Plataforma
+plataforma
 plataformas
 platform
 Platform
@@ -4727,6 +4852,7 @@ Pode
 podem
 poderia
 pods
+POI
 point
 Point
 pointer
@@ -4940,7 +5066,8 @@ problemática
 process
 Processa
 processamento
-processar
+Processamento
+processed
 processes
 processing
 processo
@@ -4956,6 +5083,7 @@ production
 Production
 Productivity
 Produtividade
+produto
 produtos
 Professional
 professional
@@ -4978,6 +5106,7 @@ Programação
 programação
 programming
 Progress
+progress
 progression
 Proibição
 proibidos
@@ -5019,6 +5148,8 @@ prompts
 pronto
 Pronto
 prontos
+prontuario
+prontuários
 propagação
 properly
 Property
@@ -5182,6 +5313,7 @@ rápido
 RÁPIDO
 rápidos
 Rápidos
+rastreabilidade
 rastreado
 rastreadores
 rastreamento
@@ -5199,6 +5331,7 @@ rationalizations
 rawCmd
 rawUrl
 razoáveis
+RBAC
 rdquo
 reached
 react
@@ -5253,9 +5386,12 @@ recomendados
 recomendar
 recomende
 Recommended
+reconciliation
+Reconciliation
 reconhece
 reconhecido
 Record
+records
 recovery
 recruitment
 recrutadores
@@ -5290,6 +5426,7 @@ Redis
 redução
 reduce
 reduced
+reduction
 Redundancy
 reduza
 Reduza
@@ -5309,8 +5446,8 @@ Refatorar
 refatorar
 Reference
 references
-referência
 Referência
+referência
 referências
 Referências
 Referrer
@@ -5319,14 +5456,15 @@ reflects
 reflete
 refresh
 refreshed
-refueling
 regarding
 RegExp
 regionais
 regional
 registrar
+registration
 registrations
 Registre
+registro
 Regra
 regras
 Regras
@@ -5354,6 +5492,7 @@ relaxed
 relevante
 relevantes
 reliability
+Reliable
 reliable
 reload
 reloading
@@ -5387,12 +5526,13 @@ repeat
 Repeat
 Repetitive
 replace
+replacement
 replacing
 replicada
 repo
 report
 reported
-reports
+reporting
 repositories
 repositório
 Repositório
@@ -5503,6 +5643,7 @@ retail
 retorna
 Retorna
 Retorno
+retorno
 retrabalho
 retries
 retrospectivamente
@@ -5513,8 +5654,10 @@ Return
 returns
 ReturnType
 reutilizáveis
+reveal
 revela
 Revela
+revelação
 revelar
 Revenue
 reverse
@@ -5533,12 +5676,14 @@ rickroll
 Rickrolled
 right
 rígidos
+rigorosa
 rigorosas
 Rings
 risca
 risk
 Risk
 RLS
+RMA
 robô
 robôs
 Robot
@@ -5612,16 +5757,20 @@ Runtime
 sabe
 saber
 saem
+Safe
+safe
+safeguards
 safeLang
-safety
 Saída
 saída
 saídas
 Sail
 saindo
 sair
+salmao
 salva
 Salva
+salvaguardas
 Salvar
 salvar
 same
@@ -5640,7 +5789,6 @@ saved
 Saves
 say
 says
-scalability
 scalable
 scale
 scan
@@ -5649,6 +5797,7 @@ Scannable
 scenario
 Scenario
 scenarios
+schema
 scheme
 SchoolIcon
 Sci
@@ -5660,6 +5809,7 @@ scout
 Scout
 scratch
 screen
+Screen
 screens
 script
 Script
@@ -5693,7 +5843,6 @@ sections
 sector
 Sector
 sectors
-Secundário
 secundários
 secure
 security
@@ -5720,6 +5869,7 @@ segundo
 segura
 segurança
 Segurança
+seguras
 seguro
 seja
 Seja
@@ -5760,7 +5910,9 @@ Senhor
 Sênior
 senior
 Senior
+Sensitive
 sensitivity
+Sensíveis
 sensíveis
 sentido
 seo
@@ -5787,6 +5939,7 @@ Service
 service
 services
 serviço
+servicos
 serviços
 servidor
 Servidores
@@ -5855,6 +6008,7 @@ showing
 Shows
 shows
 shrink
+SIBAR
 sIdx
 Siga
 sigilo
@@ -5920,6 +6074,7 @@ situation
 size
 Size
 sizes
+sizing
 skill
 Skill
 SKILL
@@ -5940,6 +6095,7 @@ slice
 slide
 slim
 Slim
+slip
 slot
 slow
 slug
@@ -5952,6 +6108,7 @@ Smooth
 snap
 snapshot
 snippet
+SOAP
 sob
 Sob
 Sobre
@@ -5966,6 +6123,7 @@ sociais
 social
 Social
 Socials
+socioassistencial
 sofisticado
 sofrem
 software
@@ -6038,6 +6196,7 @@ Squircle
 src
 SRP
 SSG
+SSL
 SSR
 Stack
 stack
@@ -6092,6 +6251,7 @@ store
 storefront
 story
 Story
+Storybook
 storytelling
 Straits
 Streaming
@@ -6127,6 +6287,7 @@ styling
 Styling
 sua
 Sua
+SUAS
 suas
 suave
 Suave
@@ -6147,6 +6308,8 @@ subsets
 Substitua
 Substitui
 substitui
+Substituição
+substituir
 substituto
 subtitle
 succeeds
@@ -6161,6 +6324,7 @@ sudo
 sudoers
 suficiente
 sugerido
+suite
 suíte
 suites
 suítes
@@ -6187,6 +6351,7 @@ suposição
 suposições
 Support
 support
+Supports
 suppressHydrationWarning
 suprimido
 surface
@@ -6204,6 +6369,7 @@ Swing
 switch
 Switch
 switches
+Switches
 sym
 symptom
 symptoms
@@ -6221,6 +6387,7 @@ systems
 tabelas
 table
 tables
+tabular
 tag
 Tag
 tagIdx
@@ -6245,6 +6412,7 @@ target
 targetDirs
 targetFiles
 Targets
+tax
 Taxa
 tbody
 TCC
@@ -6290,6 +6458,7 @@ Tecnológicas
 tecnológicas
 tecnológico
 tela
+Telas
 telas
 telemetria
 telemetry
@@ -6314,6 +6483,8 @@ temporário
 temporários
 temptation
 tempted
+Tenancy
+tenant
 Tenho
 tentador
 tentar
@@ -6345,8 +6516,8 @@ testados
 Testando
 Testar
 testar
-Teste
 teste
+Teste
 Tested
 Testes
 testes
@@ -6404,16 +6575,17 @@ threads
 three
 throttle
 through
+throughput
 throw
 Thymeleaf
 ticket
 ticks
 tIdx
 tie
-tier
 tiers
 tight
 tightly
+Tika
 time
 Time
 timeline
@@ -6468,6 +6640,7 @@ TODO
 todos
 Todos
 TODOS
+toggle
 toggleMobileMenu
 toggles
 toHaveAttribute
@@ -6490,6 +6663,7 @@ tons
 too
 took
 TOOL
+toolbar
 toolResults
 Tools
 tools
@@ -6516,7 +6690,7 @@ Trabalho
 trabalhos
 trace
 Trace
-traceable
+traceability
 traced
 Traces
 traces
@@ -6564,6 +6738,7 @@ Tratamento
 tratamento
 tratar
 trate
+trava
 travados
 travar
 traveler
@@ -6610,6 +6785,7 @@ turbopack
 Turned
 Tutor
 twice
+Twig
 twitter
 Two
 txt
@@ -6661,9 +6837,13 @@ Unialfa
 único
 únicos
 unidade
+unidades
+unificada
 unified
 unir
+unit
 Unitários
+units
 universais
 universe
 UNIVERSE
@@ -6684,6 +6864,8 @@ update
 updateClock
 updating
 upgrade
+upload
+uploads
 uppercase
 uri
 url
@@ -6693,7 +6875,9 @@ URLs
 Usa
 usa
 usá
+usabilidade
 Usabilidade
+usability
 usado
 usage
 Usage
@@ -6783,9 +6967,9 @@ variável
 Variável
 various
 varreduras
+vazão
 vazia
 vazio
-vehicle
 veículos
 veio
 veja
@@ -6834,7 +7018,6 @@ Viewport
 viewport
 viewports
 viewProject
-vigia
 VilleSIlva
 vim
 Vim
@@ -6869,10 +7052,10 @@ vitest
 Vitest
 vitrine
 Vitrine
-viva
 vivência
 Vivo
 VLANs
+VLibras
 Você
 você
 volta
@@ -6920,6 +7103,7 @@ webkit
 WebkitAppearance
 WebkitOverflowScrolling
 webmanifest
+webp
 Webpack
 webpack
 website
@@ -6989,7 +7173,6 @@ workflows
 WorkIcon
 working
 workingDirectory
-workloads
 works
 workspace
 workspaceFolder
@@ -7004,14 +7187,18 @@ writing
 wrong
 www
 xaxL
+XLSX
 XlsxWriter
 xMidYMid
 xml
+XML
 xmlns
+XSD
 XSS
 xyz
 yaml
 yard
+yards
 yearly
 years
 yellow

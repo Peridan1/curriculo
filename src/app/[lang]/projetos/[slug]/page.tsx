@@ -26,6 +26,7 @@ interface ProjectDetail {
     inDevelopment?: boolean;
     backButton: string;
     image?: string;
+    gallery?: string[];
     tags?: string[];
     lessons?: string;
     stackDetail?: string[];
@@ -48,10 +49,18 @@ function getTechAnchor(tag: string): string | null {
     if (t.includes("mikrotik") || t.includes("windows server") || t.includes("redes") || t.includes("hardware")) {
         return "hardware";
     }
-    if (t.includes("php") || t.includes("laravel") || t.includes("slim") || t.includes("mysql") || t.includes("mvc")) {
+    if (
+        t.includes("php") ||
+        t.includes("laravel") ||
+        t.includes("slim") ||
+        t.includes("doctrine") ||
+        t.includes("mysql") ||
+        t.includes("postgres") ||
+        t.includes("mvc")
+    ) {
         return "php";
     }
-    if (t.includes("docker") || t.includes("linux") || t.includes("redis")) {
+    if (t.includes("docker") || t.includes("linux") || t.includes("redis") || t.includes("kubernetes")) {
         return "docker";
     }
     if (
@@ -275,6 +284,31 @@ export default async function ProjectTemplate({
                         </div>
                     )}
                 </div>
+
+                {/* Galeria de Telas */}
+                {projectData.gallery && projectData.gallery.length > 0 && (
+                    <div className="mt-12">
+                        <h2 className="text-2xl font-black text-cyan-800 dark:text-cyan-400 mb-6">
+                            {lang === "pt" ? "Galeria de Telas" : "Screen Gallery"}
+                        </h2>
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            {projectData.gallery.map((img, gIdx) => (
+                                <div
+                                    key={gIdx}
+                                    className="relative aspect-video rounded-2xl overflow-hidden border border-slate-200 dark:border-cyan-500/20 shadow-lg bg-slate-100 dark:bg-slate-900"
+                                >
+                                    <Image
+                                        src={img}
+                                        alt={`${projectData.title} - ${gIdx + 2}`}
+                                        fill
+                                        sizes="(max-width: 768px) 100vw, 50vw"
+                                        className="object-cover"
+                                    />
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                )}
 
                 {/* Ações e Links */}
                 <div className="mt-12 print:mt-6 flex flex-wrap items-center gap-4">
