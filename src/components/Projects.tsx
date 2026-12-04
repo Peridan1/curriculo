@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import {
@@ -69,7 +70,7 @@ export default function Projects({ dict, lang }: ProjectsProps) {
                 {/* Cabeçalho da Seção */}
                 <div className="flex flex-col items-center text-center mb-12">
                     <span className="text-xs font-black uppercase tracking-widest text-cyan-700 dark:text-cyan-400 mb-2">
-                        Engenharia & Criações
+                        {lang === "pt" ? "Engenharia & Criações" : "Engineering & Creations"}
                     </span>
                     <h2 className="text-3xl lg:text-4xl font-black mb-4 bg-linear-to-r from-cyan-600 via-teal-600 to-emerald-600 dark:from-cyan-400 dark:via-teal-300 dark:to-emerald-400 bg-clip-text text-transparent">
                         {dict.projectsSection.title}
@@ -85,16 +86,18 @@ export default function Projects({ dict, lang }: ProjectsProps) {
                 {/* Controles de Navegação Horizontal */}
                 <div className="flex justify-end gap-2 mb-4">
                     <button
+                        type="button"
                         onClick={() => scroll("left")}
                         className="size-10 rounded-full border border-slate-300 dark:border-cyan-500/20 bg-white dark:bg-slate-900/80 hover:bg-slate-100 dark:hover:bg-cyan-500/10 hover:border-cyan-500 text-cyan-800 dark:text-cyan-400 flex items-center justify-center transition-all cursor-pointer shadow-md"
-                        aria-label="Rolar para a esquerda"
+                        aria-label={lang === "pt" ? "Rolar para a esquerda" : "Scroll left"}
                     >
                         <ArrowLeftIcon className="size-5" />
                     </button>
                     <button
+                        type="button"
                         onClick={() => scroll("right")}
                         className="size-10 rounded-full border border-slate-300 dark:border-cyan-500/20 bg-white dark:bg-slate-900/80 hover:bg-slate-100 dark:hover:bg-cyan-500/10 hover:border-cyan-500 text-cyan-800 dark:text-cyan-400 flex items-center justify-center transition-all cursor-pointer shadow-md"
-                        aria-label="Rolar para a direita"
+                        aria-label={lang === "pt" ? "Rolar para a direita" : "Scroll right"}
                     >
                         <ArrowRightIcon className="size-5" />
                     </button>
@@ -118,12 +121,14 @@ export default function Projects({ dict, lang }: ProjectsProps) {
                             className="shrink-0 w-[88vw] sm:w-90 md:w-100 lg:w-105 snap-start group rounded-3xl overflow-hidden border border-slate-200 dark:border-cyan-500/15 bg-white dark:bg-slate-900/70 backdrop-blur-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:shadow-2xl hover:shadow-cyan-500/10 shadow-sm"
                         >
                             {/* Imagem do Projeto */}
-                            <div
-                                className="aspect-video bg-cover bg-center overflow-hidden relative bg-slate-200 dark:bg-slate-800"
-                                style={{
-                                    backgroundImage: `url('${project.image}')`,
-                                }}
-                            >
+                            <div className="aspect-video overflow-hidden relative bg-slate-200 dark:bg-slate-800">
+                                <Image
+                                    src={project.image}
+                                    alt={project.title}
+                                    fill
+                                    sizes="(max-width: 640px) 88vw, (max-width: 1024px) 400px, 420px"
+                                    className="object-cover"
+                                />
                                 <div className="absolute inset-0 bg-slate-950/15 dark:bg-slate-950/40 group-hover:bg-transparent transition-all duration-500"></div>
 
                                 {/* Badges de Status */}

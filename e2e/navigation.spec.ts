@@ -15,16 +15,16 @@ test.describe("Navegação, Menu Mobile e Temas", () => {
     test("alternância entre tema claro e escuro altera a classe do elemento html", async ({ page }) => {
         await page.goto("/pt");
 
+        const html = page.locator("html");
+        await expect(html).toHaveClass(/dark/);
+
         const themeToggle = page.getByRole("button", { name: /Alternar para Modo/i });
         await expect(themeToggle).toBeVisible();
 
-        const html = page.locator("html");
-        const initialClass = await html.getAttribute("class");
+        const initialClass = (await html.getAttribute("class")) ?? "";
 
         await themeToggle.click();
-        const updatedClass = await html.getAttribute("class");
-
-        expect(initialClass).not.toBe(updatedClass);
+        await expect(html).not.toHaveAttribute("class", initialClass);
     });
 
     test("menu mobile abre e fecha corretamente no viewport mobile", async ({ page, isMobile }) => {
@@ -34,7 +34,7 @@ test.describe("Navegação, Menu Mobile e Temas", () => {
 
         await page.goto("/pt");
 
-        const menuBtn = page.getByRole("button", { name: /Abrir menu de navegação/i });
+        const menuBtn = page.getByRole("button", { name: /(Abrir|Fechar) menu de navegação/i });
         await expect(menuBtn).toBeVisible();
         await expect(menuBtn).toHaveAttribute("aria-expanded", "false");
 

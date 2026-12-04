@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Header from "../../../../components/Header";
 import Footer from "../../../../components/Footer";
 import CookieBanner from "../../../../components/CookieBanner";
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
     ArrowLeftIcon,
@@ -63,7 +63,19 @@ function getTechAnchor(tag: string): string | null {
     if (t.includes("docker") || t.includes("linux") || t.includes("redis") || t.includes("kubernetes")) {
         return "docker";
     }
-    if (t.includes("react") || t.includes("next") || t.includes("typescript") || t.includes("javascript")) {
+    if (
+        t.includes("react") ||
+        t.includes("next") ||
+        t.includes("typescript") ||
+        t.includes("javascript") ||
+        t.includes("node") ||
+        t.includes("vite") ||
+        t.includes("bootstrap") ||
+        t.includes("html") ||
+        t.includes("css") ||
+        t.includes("seo") ||
+        t.includes("ui/ux")
+    ) {
         return "frontend";
     }
     if (t.includes("python") || t.includes("pandas") || t.includes("polars") || t.includes("automação") || t.includes("etl")) {
@@ -188,12 +200,15 @@ export default async function ProjectTemplate({
 
                 {/* Imagem de Destaque */}
                 {projectData.image ? (
-                    <div
-                        className="w-full aspect-video bg-cover bg-center rounded-3xl border border-slate-200 dark:border-cyan-500/20 mb-10 overflow-hidden shadow-2xl shadow-cyan-500/10 relative"
-                        style={{
-                            backgroundImage: `url('${projectData.image}')`,
-                        }}
-                    >
+                    <div className="w-full aspect-video rounded-3xl border border-slate-200 dark:border-cyan-500/20 mb-10 overflow-hidden shadow-2xl shadow-cyan-500/10 relative bg-slate-200 dark:bg-slate-800">
+                        <Image
+                            src={projectData.image}
+                            alt={projectData.title}
+                            fill
+                            priority
+                            sizes="(max-width: 1024px) 100vw, 960px"
+                            className="object-cover"
+                        />
                         <div className="absolute top-4 right-4 z-10 flex gap-2">
                             {projectData.liveUrl && (
                                 <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-600/90 text-white text-xs font-extrabold shadow-md backdrop-blur-xs">

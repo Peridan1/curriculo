@@ -164,7 +164,7 @@ export default function BentoGrid({ dict, lang }: BentoProps) {
                         </div>
                         <div className="pt-4 flex items-center gap-2 text-xs font-bold text-emerald-700 dark:text-emerald-400">
                             <span className="size-2 rounded-full bg-emerald-500 animate-ping"></span>
-                            Online & Ready
+                            {lang === "pt" ? "Online & Disponível" : "Online & Ready"}
                         </div>
                     </div>
 

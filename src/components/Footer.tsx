@@ -41,23 +41,28 @@ export default function Footer({ dict, lang = "pt" }: FooterProps) {
                             <div className="size-9 bg-linear-to-br from-cyan-400 to-emerald-500 rounded-xl flex items-center justify-center text-slate-950 font-black shadow-md shadow-cyan-500/20">
                                 <TerminalIcon className="size-5" />
                             </div>
-                            <h2 className="text-cyan-700 dark:text-cyan-400 text-xl font-black">
+                            <span className="text-cyan-700 dark:text-cyan-400 text-xl font-black">
                                 Peridan<span className="text-slate-950 dark:text-slate-100">.dev</span>
-                            </h2>
+                            </span>
                         </div>
                         <p className="text-slate-700 dark:text-slate-400 text-xs max-w-sm leading-relaxed font-medium">
-                            Daniel Satel Pereira • Desenvolvedor Full Stack Júnior
+                            {lang === "pt"
+                                ? "Daniel Satel Pereira • Desenvolvedor Full Stack Júnior"
+                                : "Daniel Satel Pereira • Junior Full Stack Developer"}
                             <br />
-                            Umuarama/PR – Brasil
+                            {dict.footer.location || (lang === "pt" ? "Umuarama/PR – Brasil" : "Umuarama/PR – Brazil")}
                         </p>
                     </div>
 
                     {/* Links Rápidos */}
                     <div className="flex flex-col items-center md:items-start gap-3">
                         <h3 className="text-xs font-black uppercase tracking-widest text-cyan-800 dark:text-cyan-400">
-                            {dict.footer.quickLinks || "Links Rápidos"}
+                            {dict.footer.quickLinks || (lang === "pt" ? "Links Rápidos" : "Quick Links")}
                         </h3>
-                        <nav className="flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs font-bold text-slate-700 dark:text-slate-300" aria-label="Links rápidos do rodapé">
+                        <nav
+                            className="flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs font-bold text-slate-700 dark:text-slate-300"
+                            aria-label={lang === "pt" ? "Links rápidos do rodapé" : "Footer quick links"}
+                        >
                             <Link href={`/${lang}`} className="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">
                                 {dict.header?.home || "Início"}
                             </Link>
@@ -82,7 +87,7 @@ export default function Footer({ dict, lang = "pt" }: FooterProps) {
                         <a
                             className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-cyan-500/20 text-slate-900 dark:text-slate-300 hover:text-cyan-700 dark:hover:text-cyan-400 hover:border-cyan-500 transition-all text-xs font-bold shadow-xs hover:shadow-cyan-500/10"
                             href="mailto:danielsatelpereira@gmail.com"
-                            title="Enviar E-mail"
+                            title={lang === "pt" ? "Enviar E-mail" : "Send Email"}
                         >
                             <MailIcon className="size-4 text-cyan-700 dark:text-cyan-400" />
                             danielsatelpereira@gmail.com

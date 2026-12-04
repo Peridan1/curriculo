@@ -37,7 +37,7 @@ export default function CookieBanner({ dict, lang }: CookieBannerProps) {
 
     return (
         <aside
-            aria-label="Aviso de Cookies e Privacidade"
+            aria-label={lang === "pt" ? "Aviso de Cookies e Privacidade" : "Cookies and Privacy Notice"}
             className="fixed bottom-6 right-6 left-6 sm:left-auto sm:max-w-md z-50 print:hidden p-5 rounded-2xl bg-white/95 dark:bg-slate-900/95 border border-slate-300 dark:border-cyan-500/30 shadow-2xl backdrop-blur-xl transition-all animate-in fade-in slide-in-from-bottom-4 duration-300"
         >
             <div className="flex items-start gap-3">
@@ -46,6 +46,7 @@ export default function CookieBanner({ dict, lang }: CookieBannerProps) {
                     <p className="mb-3">{cb.text}</p>
                     <div className="flex items-center gap-3">
                         <button
+                            type="button"
                             onClick={handleAccept}
                             className="px-4 py-1.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-black text-xs transition-all shadow-md shadow-cyan-500/20 cursor-pointer"
                         >

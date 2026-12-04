@@ -33,7 +33,7 @@
             "whoamiText": "Daniel Satel Pereira (Peridan)\nIdade: 24 anos | Localização: Umuarama/PR – Brasil\nFormação: Sistemas para Internet (UniALFA)\nPerfil: Desenvolvedor Full Stack Júnior com paixão por arquiteturas escaláveis, código limpo e alta performance.",
             "skillsText": "⚡ Backend: PHP 8+, Laravel, Node.js (NestJS), Java (Spring Boot), Python\n🎨 Frontend: React 19, Next.js 16 (App Router), TypeScript, TailwindCSS v4\n🗄️ Bancos de Dados: MySQL, PostgreSQL, Modelagem Relacional\n🛠️ Infra & DevOps: Mikrotik RouterOS, Windows Server, Docker, Git/GitHub",
             "stackText": "Arquitetura: Clean Code, MVC, RESTful APIs, Server Components, SSR/SSG, WCAG AAA Acessibilidade e 60 FPS fluídos.",
-            "projectsText": "Principais projetos em destaque:\n  1. Brisamar Pescados (Next.js 16, React 19, TypeScript) - https://www.brisamarpescados.com.br\n  2. Controle de Frota & Robô Python (Laravel, Docker, Python) - PMU\n  3. JF Informática e Games (SPA, Tailwind, JS) - https://jfinformaticaegames.com.br\n  4. Hub de ONGs (Bem-Digital) - Laravel, Blade, MySQL\n  5. Gestão de Investimentos - PHP POO, MVC\nDigite 'curriculo' ou 'projects' para navegar.",
+            "projectsText": "Principais projetos em destaque:\n  1. Brisamar Pescados (Next.js 14, React 18, Supabase) - https://www.brisamarpescados.com.br\n  2. Controle de Frota & Worker Python (Laravel 12, Redis, Polars) - PMU\n  3. JF Informática e Games (Next.js 16, React 19, Tailwind v4) - https://jfinformaticaegames.com.br\n  4. Hub de ONGs (Bem-Digital) - Laravel, Blade, MySQL\n  5. Hotsite UniALFA v1.0 - PHP 8.2, Node.js/TS, Java Swing\nDigite 'curriculo' ou 'projects' para navegar.",
             "curriculoText": "Redirecionando para o Currículo Formal completo...",
             "contactText": "📬 E-mail: danielsatelpereira@gmail.com\n📱 WhatsApp: (041) 9 9952-1315\n🐙 GitHub: github.com/Peridan1\n💼 LinkedIn: linkedin.com/in/daniel-satel-pereira",
             "unknownCommand": "Comando não reconhecido. Digite 'help' para ver os comandos ou 'curiosidades' para explorar.",
@@ -382,7 +382,7 @@
             "challengesTitle": "Arquitetura Next.js, SEO e Conversão Direta",
             "challenges": "Construído utilizando Next.js com App Router e Server Components para máxima velocidade de carregamento e indexação impecável no Google. Possui catálogo de produtos categorizado com filtros rápidos, seção dedicada de receitas culinárias com passo a passo, integração direta com WhatsApp para pedidos e design temático moderno.",
             "liveUrl": "https://www.brisamarpescados.com.br/",
-            "repoUrl": "https://github.com/Peridan1/peixaria-brisamar",
+            "repoUrl": null,
             "isInternal": false,
             "inDevelopment": false,
             "backButton": "Voltar para o Início",
@@ -399,32 +399,36 @@
         "fleet-manager": {
             "featured": true,
             "title": "Sistema de Controle de Frota & Worker Python/Redis",
-            "shortDescription": "Sistema corporativo conteinerizado em Laravel 12, MySQL 8, Redis e Worker Python (Polars/PyArrow) para gestão de pátio, telemetria e relatórios públicos na Prefeitura de Umuarama.",
+            "shortDescription": "Sistema corporativo conteinerizado em Laravel 12, MySQL 8, Redis e Worker Python (Polars/PyArrow) para gestão de pátio, auditoria, telemetria GPS e relatórios públicos na Prefeitura de Umuarama.",
             "tags": [
                 "Laravel 12",
-                "Docker / Sail",
                 "Redis",
                 "Python (Polars)",
-                "MySQL"
+                "MySQL 8",
+                "Docker / Sail"
             ],
             "image": "/images/projects/fleet-manager.webp",
+            "gallery": [
+                "/images/projects/fleet-manager-02-claro.webp",
+                "/images/projects/fleet-manager-03-movimentacoes.webp"
+            ],
             "period": "Setor Público – Prefeitura Municipal de Umuarama",
-            "description": "Sistema interno desenvolvido para gerenciar a movimentação de frotas, motoristas, pátios públicos e telemetria GPS na Prefeitura de Umuarama. Evoluiu para uma arquitetura orientada a eventos com fila Redis FIFO, worker dedicado em Python 3.12 e controle granular de módulos em tempo de execução.",
+            "description": "Sistema interno robusto (v1.7.0) desenvolvido para gerenciar entradas e saídas de veículos, frotas, motoristas, auditoria e controle de combustível na Prefeitura de Umuarama. Evoluiu para uma arquitetura orientada a eventos com fila Redis FIFO, worker dedicado em Python 3.12 e controle granular de módulos em tempo de execução.",
             "challengesTitle": "Arquitetura Laravel + Redis + Worker Python e Kill Switch em Runtime",
-            "challenges": "Processamento assíncrono de relatórios gerenciais e análises via fila Redis consumida por Worker Python (Polars, PyArrow e XlsxWriter), garantindo alta vazão sem travar requisições web. Implementação de Kill Switch dinâmico de módulos via cache/middleware, trava de retorno, autenticação Sanctum, auditoria técnica com toggle JSON (Spatie Activitylog) e cobertura automatizada PHPUnit + pytest.",
+            "challenges": "Processamento assíncrono de relatórios gerenciais e telemetria Inviocar via fila Redis consumida por Worker Python (Polars, PyArrow e XlsxWriter), garantindo alta vazão sem travar requisições web. Implementação de Kill Switch dinâmico de módulos via cache/middleware, trava de retorno, autenticação Sanctum, auditoria técnica com toggle JSON (Spatie Activitylog), DomPDF, manuais MkDocs por perfil e 34 suítes PHPUnit + pytest.",
             "liveUrl": null,
             "repoUrl": null,
             "isInternal": true,
             "inDevelopment": false,
             "backButton": "Voltar para o Início",
-            "impact": "Automatização de relatórios pesados de frota e telemetria sem gargalos no PHP, rastreabilidade completa de alterações em auditoria JSON e operação contínua com manuais por perfil.",
+            "impact": "Automatização de relatórios pesados de frota e telemetria sem gargalos no PHP, rastreabilidade completa de alterações em auditoria JSON e operação contínua apoiada por testes PHPUnit e pytest.",
             "lessons": "Desacoplamento de processamento analítico pesado via Redis + Python Polars e uso de feature flags/Kill Switch em runtime para governança segura de módulos em ambiente corporativo.",
             "stackDetail": [
-                "Laravel 12 (PHP 8.3), Sanctum & Spatie Activitylog",
-                "Redis (Fila FIFO) & Worker Python 3.12 (Polars, PyArrow, XlsxWriter)",
+                "Laravel 12 + PHP 8.3 (Docker/Sail), Sanctum & Spatie Activitylog",
+                "Redis (Fila FIFO & Cache) & Worker Python 3.12 (Polars, PyArrow, XlsxWriter)",
                 "MySQL 8 Relacional & DomPDF",
                 "Alpine.js 3, Tailwind CSS & Chart.js 4",
-                "Docker / Laravel Sail & Testes PHPUnit + pytest"
+                "Testes Automatizados (34 suítes PHPUnit & pytest)"
             ]
         },
         "jf-informatica": {
@@ -448,7 +452,7 @@
             "challengesTitle": "Experiência do Usuário (UI/UX) e Funil de Atendimento",
             "challenges": "Migração do site legado para exportação estática (output: 'export') em Next.js 16 + React 19 com Tailwind CSS v4, preservando o SEO com redirecionamentos 301 e JSON-LD LocalBusiness, além de alternância de tema claro/escuro sem flash e modal interativo de orçamento enviado direto para o WhatsApp.",
             "liveUrl": "https://jfinformaticaegames.com.br/",
-            "repoUrl": "https://github.com/Peridan1/JFInfo",
+            "repoUrl": null,
             "isInternal": false,
             "inDevelopment": false,
             "backButton": "Voltar para o Início",
@@ -496,7 +500,7 @@
         "bolao-copa": {
             "featured": false,
             "title": "Bolão da Copa • React Native & Spring Boot",
-            "shortDescription": "Aplicativo mobile e API desenvolvidos durante Hackathon acadêmico para apostas e palpites esportivos com React Native e Java Spring Boot.",
+            "shortDescription": "Aplicativo mobile (Expo) e painel administrativo Thymeleaf integrados a uma API Java Spring Boot com JWT e MySQL 8.",
             "tags": [
                 "React Native",
                 "Java",
@@ -505,42 +509,68 @@
                 "Hackathon"
             ],
             "image": "/images/projects/bolao-copa.webp",
+            "gallery": [
+                "/images/projects/bolao-copa-02-partidas.webp",
+                "/images/projects/bolao-copa-03-ranking.webp"
+            ],
             "period": "Hackathon Acadêmico – UniALFA",
-            "description": "Solução mobile com arquitetura cliente-servidor criada em maratona de programação (Hackathon) para gerenciamento de bolões e palpites esportivos da Copa do Mundo. A aplicação conecta um aplicativo móvel reativo a um backend robusto em Java.",
-            "challengesTitle": "Integração Mobile React Native e Backend Spring Boot",
-            "challenges": "Desenvolvimento ágil sob pressão de tempo: criação de endpoints RESTful em Java com Spring Boot e validações de regras de pontuação de partidas, consumidos em tempo real pelo app em React Native com interface dinâmica e responsiva.",
+            "description": "Solução multi-plataforma criada em maratona de programação (Hackathon) para gerenciamento de bolões e palpites esportivos da Copa do Mundo. Conecta aplicativo mobile em React Native/Expo, painel administrativo SSR em Thymeleaf e backend RESTful em Java Spring Boot com MySQL 8.",
+            "challengesTitle": "Ecossistema 3-em-1: Mobile Expo, Painel Thymeleaf e Spring Boot",
+            "challenges": "Desenvolvimento ágil de API RESTful segura com Spring Security e JWT, cálculo e recálculo em lote de pontuação (10 pts placar exato / 5 pts vencedor), critérios de desempate, recuperação de senha via Spring Mail e seeder automático em ambiente Docker Compose.",
             "liveUrl": null,
             "repoUrl": "https://github.com/Keltton/Projeto-Bolao-Unialfa",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Voltar para o Início"
+            "backButton": "Voltar para o Início",
+            "impact": "Entrega de um ecossistema completo (app mobile, painel web administrativo e API segura) dentro do prazo do hackathon, pronto para rodar com Docker Compose.",
+            "lessons": "Integração ágil entre Spring Boot 4, Thymeleaf SSR e React Native/Expo compartilhando autenticação JWT e regras consistentes de pontuação.",
+            "stackDetail": [
+                "Java 21 & Spring Boot 4 (Security + JWT)",
+                "React Native & Expo Router (Mobile / Web)",
+                "Painel Administrativo Thymeleaf + Bootstrap 5",
+                "MySQL 8 & Seeder Automático",
+                "Docker Compose"
+            ]
         },
         "hotsite-unialfa": {
             "featured": false,
-            "title": "Hotsite UniALFA • Multi-Stack Híbrido",
-            "shortDescription": "Portal de eventos acadêmicos integrando Front-end em PHP com microserviços e APIs em Node.js e Java, atualmente em fase de evolução e refatoração.",
+            "title": "Hotsite UniALFA • Portal Poliglota v1.0",
+            "shortDescription": "Portal acadêmico de eventos e certificados digitais integrando front-end PHP 8.2, API REST Node.js/TypeScript e backoffice desktop Java 21 Swing.",
             "tags": [
-                "Node.js",
-                "Java",
-                "PHP",
-                "RESTful API",
-                "Em Evolução"
+                "PHP 8.2",
+                "Node.js & TS",
+                "Java 21 Swing",
+                "MySQL 8",
+                "Docker"
             ],
             "image": "/images/projects/hotsite-unialfa.webp",
-            "period": "Projeto Acadêmico em Refatoração",
-            "description": "Plataforma projetada para gerenciamento de hotsites, inscrições e credenciamento de eventos acadêmicos na UniALFA. O projeto combina diferentes camadas tecnológicas conectando front-end em PHP a serviços de backend assíncronos.",
-            "challengesTitle": "Arquitetura Híbrida e Refatoração de Serviços",
-            "challenges": "Desafio de orquestração entre endpoints REST em Node.js e módulos auxiliares em Java consumidos pelo client em PHP. Projeto atualmente em processo de aprimoramento e consolidação de arquitetura para futuro lançamento público.",
+            "gallery": [
+                "/images/projects/hotsite-unialfa-02-eventos.webp",
+                "/images/projects/hotsite-unialfa-03-certificados.webp"
+            ],
+            "period": "Projeto Acadêmico v1.0.0 • UniALFA",
+            "description": "Plataforma consolidada (v1.0.0) para divulgação de eventos acadêmicos, inscrições de alunos e emissão de certificados digitais na UniALFA. O sistema integra três frentes tecnológicas distintas sobre um banco MySQL 8 único e orquestrado via Docker Compose.",
+            "challengesTitle": "Orquestração Poliglota (PHP + Node/TS + Java Swing) em Docker",
+            "challenges": "Integração entre o portal web em PHP 8.2/Bootstrap 5, API REST em Node.js 20 + TypeScript + Express + Knex + Zod, e aplicativo backoffice desktop em Java 21 Swing, com autenticação bcrypt/JWT, conexão JDBC resiliente e subida completa com um único comando Docker.",
             "liveUrl": null,
             "repoUrl": "https://github.com/Peridan1/hotsite-unialfa",
             "isInternal": false,
-            "inDevelopment": true,
-            "backButton": "Voltar para o Início"
+            "inDevelopment": false,
+            "backButton": "Voltar para o Início",
+            "impact": "Centralização de eventos acadêmicos e geração de certificados digitais autenticados em uma arquitetura multi-stack reproduzível via Docker Compose.",
+            "lessons": "Padronização de contratos REST, segurança com bcrypt/Zod e portabilidade de ambientes heterogêneos (PHP, Node.js e Java Swing) usando containers.",
+            "stackDetail": [
+                "PHP 8.2 + Apache + Bootstrap 5.3",
+                "Node.js 20, TypeScript, Express, Knex & Zod",
+                "Backoffice Desktop Java 21 Swing (Fat JAR)",
+                "MySQL 8.0 & phpMyAdmin",
+                "Docker Compose"
+            ]
         },
         "investment-manager": {
             "featured": false,
             "title": "Sistema de Gestão de Investimentos",
-            "shortDescription": "Aplicação em PHP Orientado a Objetos com arquitetura MVC e gráficos interativos de rendimento.",
+            "shortDescription": "Aplicação em PHP 8.2 Orientado a Objetos com arquitetura MVC própria, proteção CSRF, Chart.js e Docker Compose.",
             "tags": [
                 "PHP POO",
                 "Arquitetura MVC",
@@ -548,86 +578,122 @@
                 "Gráficos Interativos"
             ],
             "image": "/images/projects/investment-manager.webp",
+            "gallery": [
+                "/images/projects/investment-manager-02-ativos.webp",
+                "/images/projects/investment-manager-03-relatorio.webp"
+            ],
             "period": "Projeto Acadêmico & Prático",
-            "description": "Aplicação desenvolvida em PHP Orientado a Objetos seguindo rigorosamente a arquitetura MVC (Model-View-Controller). Permite aos usuários registrar investimentos, acompanhar rentabilidade e projetar ganhos com gráficos dinâmicos.",
-            "challengesTitle": "Modelagem Orientada a Objetos e MVC",
-            "challenges": "Separação estrita de responsabilidades entre regras de negócio, persistência de dados e apresentação visual, aplicando princípios de Clean Code, abstração de classes e cálculos financeiros precisos.",
+            "description": "Aplicação desenvolvida em PHP Orientado a Objetos e refatorada para uma arquitetura MVC artesanal (Router customizado, BaseModel e PDO Singleton). Permite registrar compras de ações, acompanhar dividendos, calcular preço médio e visualizar gráficos interativos.",
+            "challengesTitle": "Refatoração de Legado para MVC Próprio e Segurança",
+            "challenges": "Migração de scripts acoplados para MVC puro com rotas amigáveis, proteção CSRF, PDO Prepared Statements, integração com APIs financeiras (AwesomeAPI) e ambiente conteinerizado em PHP 8.2 + MySQL 8.",
             "liveUrl": null,
             "repoUrl": "https://github.com/Peridan1/investimentos-php-poo",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Voltar para o Início"
+            "backButton": "Voltar para o Início",
+            "impact": "Transformação de um projeto acadêmico acoplado em uma base MVC limpa, segura e containerizada com foco em boas práticas de POO.",
+            "lessons": "Domínio dos fundamentos de roteamento, PDO, prevenção contra SQL Injection/CSRF e separação de responsabilidades sem depender de frameworks.",
+            "stackDetail": [
+                "PHP 8.2 POO (MVC & Router Customizado)",
+                "PDO Singleton & Prepared Statements",
+                "Bootstrap 5 & Chart.js",
+                "MySQL 8.0 & Docker Compose"
+            ]
         },
         "chopits": {
             "featured": false,
-            "title": "Chopits | E-commerce",
-            "shortDescription": "Clone funcional de uma loja virtual focado em gerenciamento de estado global e rotas dinâmicas.",
+            "title": "Chopits | E-commerce SPA",
+            "shortDescription": "Plataforma de e-commerce SPA em React 19, TypeScript e Vite 7 com ofertas relâmpago, wishlist e painel administrativo com rollback de preços.",
             "tags": [
+                "React 19",
                 "TypeScript",
-                "React",
-                "Next.js",
-                "Tailwind CSS"
+                "Vite 7",
+                "Bootstrap 5",
+                "Docker"
             ],
             "image": "/images/projects/chopits.webp",
             "gallery": [
                 "/images/projects/chopits-02-catalogo.webp",
                 "/images/projects/chopits-03-detalhe.webp"
             ],
-            "period": "Projeto Acadêmico – TypeScript & Next.js",
-            "description": "Uma aplicação Front-end robusta desenvolvida para simular a experiência de compra de um grande e-commerce, com carrinho de compras interativo, listagem de produtos com filtros e cálculos em tempo real.",
-            "challengesTitle": "Tipagem Estrita e Desempenho",
-            "challenges": "O principal foco foi garantir a tipagem estrita com TypeScript em todo o fluxo de dados, eliminando erros em tempo de execução e criando uma interface ultra-rápida com componentes React.",
+            "period": "Projeto Acadêmico – React 19 & Vite 7",
+            "description": "Aplicação SPA robusta construída em React 19, TypeScript e Vite 7 para simular uma loja virtual completa com ofertas relâmpago, cupons, wishlist, carrinho em tempo real e painel administrativo completo com KPIs e gestão de banners.",
+            "challengesTitle": "SPA Resiliente, Painel Admin Avançado e Proxy Nginx",
+            "challenges": "Implementação de fallback automático para dados locais caso a API caia, edição inline e reajuste em massa de preços com snapshot/rollback no painel admin, detecção de alterações via useRef + IntersectionObserver e containerização com Nginx atuando como proxy reverso para o JSON-Server.",
             "liveUrl": null,
             "repoUrl": "https://github.com/Peridan1/trab-chopits",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Voltar para o Início"
+            "backButton": "Voltar para o Início",
+            "impact": "Experiência fluida de compra e gestão administrativa com tolerância a falhas de API e deploy padronizado via Docker + Nginx.",
+            "lessons": "Gerenciamento de estado complexo no React 19, otimização de formulários administrativos e roteamento com proxy reverso em produção.",
+            "stackDetail": [
+                "React 19, TypeScript & Vite 7",
+                "React Router v7 & Axios",
+                "Bootstrap 5 & React-Bootstrap",
+                "JSON-Server + Fallback Local",
+                "Docker & Nginx (Proxy Reverso /api/)"
+            ]
         },
         "e-script-website": {
             "featured": false,
-            "title": "E-Script Website | Soluções Web",
-            "shortDescription": "Plataforma web com interface moderna desenvolvida para apresentação de scripts, automações e utilitários digitais.",
+            "title": "E-Script Website | Landing Page Institucional",
+            "shortDescription": "Landing page institucional responsiva da E-script desenvolvida como projeto acadêmico com HTML5, CSS3, Bootstrap e FontAwesome.",
             "tags": [
                 "HTML5",
                 "CSS3",
-                "JavaScript",
-                "Automação Web"
+                "Bootstrap",
+                "FontAwesome"
             ],
             "image": "/images/projects/e-script-website.webp",
             "gallery": [
                 "/images/projects/e-script-website-02-produto.webp",
                 "/images/projects/e-script-website-03-equipe.webp"
             ],
-            "period": "Projeto Aberto • GitHub",
-            "description": "Website estruturado para demonstrar catálogo de scripts, automações e utilitários web voltados para produtividade e desenvolvimento.",
-            "challengesTitle": "Estruturação Semântica e Acessibilidade",
-            "challenges": "Implementação com foco em padrões web semânticos, carregamento ultra leve e responsividade fluída para todos os tamanhos de tela.",
+            "period": "Projeto Acadêmico • GitHub",
+            "description": "Landing page institucional responsiva criada para a E-script como projeto acadêmico de front-end, com foco em organização visual, seções de apresentação e navegação fluida.",
+            "challengesTitle": "Responsividade com Bootstrap e Semântica Web",
+            "challenges": "Construção de layout responsivo multi-dispositivo combinando marcação HTML5 semântica, estilização CSS3 customizada, sistema de grid do Bootstrap e iconografia FontAwesome.",
             "liveUrl": null,
             "repoUrl": "https://github.com/Peridan1/e-script-website",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Voltar para o Início"
+            "backButton": "Voltar para o Início",
+            "impact": "Entrega de uma landing page institucional limpa, responsiva e bem estruturada para apresentação de marca e serviços digitais.",
+            "lessons": "Consolidação de HTML5 semântico, customização de componentes Bootstrap e responsividade mobile-first.",
+            "stackDetail": [
+                "HTML5 Semântico",
+                "CSS3 Customizado",
+                "Bootstrap & FontAwesome"
+            ]
         },
         "alfaplus": {
             "featured": false,
-            "title": "AlfaPlus | Portal Acadêmico UniALFA",
-            "shortDescription": "Portal e sistema acadêmico desenvolvido no curso de Sistemas para Internet na UniALFA.",
+            "title": "AlfaPlus | Plataforma de Streaming (Front-end)",
+            "shortDescription": "Interface responsiva de plataforma de streaming desenvolvida com HTML5 e CSS3 puro, focada em Flexbox, tipografia e layout adaptativo.",
             "tags": [
-                "PHP",
-                "JavaScript",
-                "HTML5/CSS3",
-                "UniALFA"
+                "HTML5",
+                "CSS3",
+                "Flexbox",
+                "FontAwesome"
             ],
             "image": "/images/projects/alfaplus.webp",
             "period": "Projeto Acadêmico – UniALFA",
-            "description": "Aplicação desenvolvida para gerenciar fluxos estudantis, disciplinas e notas no ambiente acadêmico da UniALFA.",
-            "challengesTitle": "Lógica de Negócio e Validação de Dados",
-            "challenges": "Construção de fluxos de login, permissões de usuário e integração de banco de dados para gestão eficiente de turmas.",
+            "description": "Projeto de interface para plataforma de streaming desenvolvido no 1º período de Sistemas para Internet na UniALFA, utilizando HTML5 e CSS3 puro para construir vitrine de catálogo, cards e navegação responsiva.",
+            "challengesTitle": "Layout com Flexbox, Tipografia e Responsividade",
+            "challenges": "Estruturação de grade de títulos e menus adaptáveis sem frameworks CSS externos, utilizando Flexbox, Google Fonts e ícones FontAwesome para manter fidelidade visual em desktop e mobile.",
             "liveUrl": null,
             "repoUrl": "https://github.com/Peridan1/alfaplus-1balfa24",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Voltar para o Início"
+            "backButton": "Voltar para o Início",
+            "impact": "Primeira entrega completa de interface temática de catálogo e streaming com design responsivo desde o início da graduação.",
+            "lessons": "Domínio prático de Flexbox, alinhamento de cards, uso de fontes externas (Google Fonts) e organização de estilos CSS.",
+            "stackDetail": [
+                "HTML5",
+                "CSS3 (Flexbox & Media Queries)",
+                "FontAwesome & Google Fonts"
+            ]
         },
         "site-vitrine": {
             "featured": false,
@@ -651,7 +717,14 @@
             "repoUrl": "https://github.com/Peridan1/site-vitrine-html-css",
             "isInternal": false,
             "inDevelopment": false,
-            "backButton": "Voltar para o Início"
+            "backButton": "Voltar para o Início",
+            "impact": "Vitrine institucional extremamente leve, com carregamento instantâneo e excelente legibilidade em dispositivos móveis e desktop.",
+            "lessons": "Domínio de CSS Grid, Flexbox, hierarquia tipográfica e otimização de performance sem dependência de bibliotecas externas.",
+            "stackDetail": [
+                "HTML5 Semântico",
+                "CSS3 (Grid & Flexbox)",
+                "UI/UX Responsivo"
+            ]
         }
     },
     "footer": {
