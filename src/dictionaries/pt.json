@@ -544,6 +544,10 @@
                 "Docker"
             ],
             "image": "/images/projects/hotsite-unialfa.webp",
+            "gallery": [
+                "/images/projects/hotsite-unialfa-02-eventos.webp",
+                "/images/projects/hotsite-unialfa-03-certificados.webp"
+            ],
             "period": "Projeto Acadêmico v1.0.0 • UniALFA",
             "description": "Plataforma consolidada (v1.0.0) para divulgação de eventos acadêmicos, inscrições de alunos e emissão de certificados digitais na UniALFA. O sistema integra três frentes tecnológicas distintas sobre um banco MySQL 8 único e orquestrado via Docker Compose.",
             "challengesTitle": "Orquestração Poliglota (PHP + Node/TS + Java Swing) em Docker",
@@ -574,6 +578,10 @@
                 "Gráficos Interativos"
             ],
             "image": "/images/projects/investment-manager.webp",
+            "gallery": [
+                "/images/projects/investment-manager-02-ativos.webp",
+                "/images/projects/investment-manager-03-relatorio.webp"
+            ],
             "period": "Projeto Acadêmico & Prático",
             "description": "Aplicação desenvolvida em PHP Orientado a Objetos e refatorada para uma arquitetura MVC artesanal (Router customizado, BaseModel e PDO Singleton). Permite registrar compras de ações, acompanhar dividendos, calcular preço médio e visualizar gráficos interativos.",
             "challengesTitle": "Refatoração de Legado para MVC Próprio e Segurança",

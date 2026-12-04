@@ -492,6 +492,7 @@ ativado
 ativas
 Atividades
 ativo
+ativos
 ato
 atômicas
 atômico
@@ -5487,6 +5488,7 @@ relations
 relationship
 relative
 relativePath
+relatorio
 relatórios
 relaxed
 relevante

@@ -544,6 +544,10 @@
                 "Docker"
             ],
             "image": "/images/projects/hotsite-unialfa.webp",
+            "gallery": [
+                "/images/projects/hotsite-unialfa-02-eventos.webp",
+                "/images/projects/hotsite-unialfa-03-certificados.webp"
+            ],
             "period": "Academic Project v1.0.0 • UniALFA",
             "description": "Consolidated platform (v1.0.0) built to manage academic event portals, student registrations, and digital certificate issuance at UniALFA. Integrates three distinct technology tiers over a unified MySQL 8 database orchestrated via Docker Compose.",
             "challengesTitle": "Polyglot Orchestration (PHP + Node/TS + Java Swing) in Docker",
@@ -574,6 +578,10 @@
                 "Interactive Charts"
             ],
             "image": "/images/projects/investment-manager.webp",
+            "gallery": [
+                "/images/projects/investment-manager-02-ativos.webp",
+                "/images/projects/investment-manager-03-relatorio.webp"
+            ],
             "period": "Academic & Hands-on Project",
             "description": "Application built in Object-Oriented PHP and refactored into a clean custom MVC architecture (custom Router, BaseModel, and PDO Singleton). Allows users to track stock purchases, dividends, average cost basis, and return charts.",
             "challengesTitle": "Legacy Refactoring to Custom MVC & Security",
