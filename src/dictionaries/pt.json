@@ -478,6 +478,10 @@
                 "MySQL"
             ],
             "image": "/images/projects/bem-digital.webp",
+            "gallery": [
+                "/images/projects/bem-digital-02-campanhas.webp",
+                "/images/projects/bem-digital-03-painel.webp"
+            ],
             "period": "Projeto Acadêmico & Social",
             "description": "O Bem-Digital é um sistema modular e completo desenvolvido em Laravel (Blade/Alpine.js/Tailwind) e MySQL para gestão de campanhas de doação, controle de estoque e doadores. Permite que instituições sem fins lucrativos gerenciem doações em tempo real com transparência e segurança.",
             "challengesTitle": "Arquitetura e Desafios de Engenharia",

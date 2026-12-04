@@ -478,6 +478,10 @@
                 "MySQL"
             ],
             "image": "/images/projects/bem-digital.webp",
+            "gallery": [
+                "/images/projects/bem-digital-02-campanhas.webp",
+                "/images/projects/bem-digital-03-painel.webp"
+            ],
             "period": "Academic & Social Project",
             "description": "Bem-Digital is a comprehensive modular system developed with Laravel (Blade/Alpine.js/Tailwind) and MySQL for managing donation campaigns, inventory control, and donor relations. It enables non-profit organizations to manage donations in real time with transparency and security.",
             "challengesTitle": "Architecture and Engineering Challenges",
